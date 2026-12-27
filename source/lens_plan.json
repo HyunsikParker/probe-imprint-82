@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "seed": 846946073,
+  "regime": "shifted",
+  "rounds": 40,
+  "variants": [
+    "flat",
+    "shift",
+    "missing",
+    "double",
+    "bow",
+    "slip",
+    "reverse",
+    "lost",
+    "rotated"
+  ]
+}

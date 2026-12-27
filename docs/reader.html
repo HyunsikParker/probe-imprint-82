@@ -1,0 +1,1448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131c27">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Probe Imprint 82 · Contact reader</title>
+<style>:root{--base:#faf9f5;--panel:#fff;--ink:#162536;--dim:#47566a;--frame:#b8c2cb;--line:#d7dfe3;--blue:#193f9e;--pale:#e8efff;--white:#fff;--black:#102338;--muted:#e8edf1;--on:#0d564d;--bad:#a22a17;--danger:#fff0e9;--warn:#774900;--care:#fcf0ce;--focus:#bf3509;--display:ui-monospace,'SFMono-Regular',Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box}
+body{background:var(--base);margin:0;color:var(--ink);font:1rem/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wrap{max-width:80rem;margin:auto;padding-inline:max(1.25rem,env(safe-area-inset-left)) max(1.25rem,env(safe-area-inset-right))}
+header{background:var(--panel);border-bottom:1px solid var(--frame);padding:calc(1rem + env(safe-area-inset-top)) 0 1rem}
+.row,.title,.group,.key span,.key i,button{display:flex;align-items:center;gap:.65rem}
+.row,.group{flex-wrap:wrap}
+.row{justify-content:space-between}
+.title{font-size:1.35rem;font-weight:735;letter-spacing:-.05em;gap:.35rem}
+.title svg{margin-right:.35rem}
+.title span,.title svg{color:var(--blue)}
+.title span{font-family:var(--display);font-weight:500}
+.tag{font:600 .82rem/1.5 var(--display);color:var(--blue);letter-spacing:.035em;text-transform:uppercase}
+.lead{margin:1.6rem 0 1.1rem}
+h1,h2,p,dl{margin:0}
+h1{font-weight:645;font-size:clamp(1.95rem,3.1vw,2.65rem);line-height:1.2;letter-spacing:-.048em}
+h2{font-size:1.22rem;font-weight:630;letter-spacing:-.018em}
+p,ol{max-width:68ch;line-height:1.62;margin:.75rem 0}li+li{margin-top:.6rem}
+.mono,dd,td:not(:nth-child(2)),.readout strong,#pinID,textarea{font-family:var(--display)}
+label{display:block;font-size:.95rem;font-weight:565}
+button,select,input,textarea{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--frame);border-radius:4px;max-width:100%;min-height:46px;padding:.62rem .9rem}
+button,select,summary{cursor:pointer;touch-action:manipulation}
+button,select{font-size:.95rem;font-weight:555}
+select{padding-right:.65rem}
+button{justify-content:center;gap:.5rem}
+button:not(:disabled):hover,select:hover{border-color:var(--blue);color:var(--blue);background:var(--pale)}
+button:active{box-shadow:inset 0 0 0 2px currentColor}
+button:disabled{opacity:.6;cursor:default}
+button.primary,button[aria-pressed=true],button[aria-expanded=true]{background:var(--blue);color:var(--panel);border-color:var(--blue)}
+button.primary:not(:disabled):hover{color:var(--panel);background:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;border:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.skip:focus{display:inline-block;padding:.8rem;color:var(--blue);background:var(--panel)}
+[hidden]{display:none!important}
+.group{gap:.5rem}
+.pair,.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(19.5rem,30%);gap:clamp(1.2rem,2.8vw,2.3rem)}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+section,aside,.pair>div,.two>div{min-width:0}
+aside{padding:1.05rem 1.3rem 1rem;background:var(--panel);border:1px solid var(--frame);align-self:start}
+.drawing{background:var(--panel);border:1px solid var(--frame)}
+.drawing svg,#closeup svg{width:100%;height:auto;display:block}
+.drawing .tap{cursor:pointer}
+.drawing .tap:focus-visible{outline:0}
+.drawing .tap:hover .halo,.drawing .tap:focus-visible .halo{stroke:var(--focus);stroke-dasharray:.5 .32}
+.drawing text,#closeup text{font:500 1.38px var(--display);fill:var(--ink)}
+.drawing .ruler{font-size:1.22px;fill:var(--dim)}
+.drawing .heavy{font-weight:800;fill:var(--blue)}
+.key,#register,.sub,footer{color:var(--dim);font-size:.9rem}
+.key{padding:.75rem 0}
+.key .group{gap:1rem}
+.key span{gap:.38rem}
+.key i{width:.8rem;height:.8rem;color:var(--blue);border-radius:50%}
+.key .ring{border:2px solid currentColor}
+.key .dot{background:var(--ink);width:.58rem;height:.58rem}
+.key .dash{border:2px dashed var(--dim);border-radius:0}
+#register{border-top:1px solid var(--frame);padding:.75rem 0;font-family:var(--display)}
+#register strong{color:var(--on)}
+#register strong.stop{color:var(--bad)}
+#pinID{font-size:1.46rem;max-width:15ch}
+#detailPhoto{display:block;width:min(100%,17.5rem);height:auto;margin:.5rem auto}
+.modes{margin-top:.6rem;gap:0}
+.modes button{font-size:.93rem;min-height:44px;flex:1;padding:.26rem .6rem}
+.modes button+button{border-left:none}
+tbody th button[aria-pressed=true]{color:var(--blue);background:transparent}
+.nav{flex-wrap:wrap}
+#closeup{margin:.5rem auto;width:min(100%,17.5rem)}
+#closeup text{font-size:12.5px}
+.readout{border-block:1px solid var(--line);padding:.58rem 0}
+.readout strong{font-size:1.24rem;letter-spacing:-.03em}
+dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem .5rem;font-size:.94rem}
+dd{text-align:right;margin:0;font-weight:540}
+dt{color:var(--dim)}
+.nav{margin-top:1.15rem;gap:.5rem}
+.nav .mono{font-size:.9rem}
+.inside{color:var(--on)}
+.border{color:var(--warn)}
+.overhang,.blocked{color:var(--bad)}
+.unread{color:var(--dim)}
+#pinStatus{font-weight:665}
+#pinStatus.border,#pinStatus.overhang,#pinStatus.blocked{padding:.175rem .46rem;background:var(--danger)}
+#pinStatus.border{background:var(--care)}
+#alert,.fault,#setupError:not(:empty),#photoError:not(:empty){color:var(--bad);border-left:4px solid currentColor;padding:.9rem .95rem;background:var(--danger);margin:1rem 0}
+details{border-block:1px solid var(--frame);margin:1.5rem 0;padding:0 .25rem}
+summary{padding:.85rem 0;font-weight:625;min-height:48px}
+summary:hover{color:var(--blue)}
+details .two{padding:0 0 1rem}
+#calStats dl{margin:1rem 0}
+#calStats dt,#calStats dd{border-bottom:1px solid var(--line);padding:.24rem 0}
+#sheet{width:100%;overflow:auto;margin:.8rem 0 1.25rem}
+table{width:100%;border-spacing:0;border-collapse:collapse;white-space:nowrap}
+td,th{text-align:right;padding:.25rem .85rem;border-bottom:1px solid var(--line);font-size:.93rem}
+th,thead{color:var(--dim);font-weight:560}
+thead{background:var(--muted)}thead th{padding-block:.66rem}
+tr>*:nth-child(-n+2){text-align:left}
+td:nth-child(2){font-weight:565}
+tbody tr.selected{background:var(--pale)}
+tbody tr.selected th{box-shadow:inset 3px 0 var(--blue)}
+tbody th button{background:transparent;border-color:transparent;font:600 1rem/1.1 var(--display);text-decoration:underline;text-underline-offset:3px;color:var(--blue)}
+#setup,#align{padding:1.5rem 0;border-bottom:1px solid var(--frame)}
+#setup .two{margin-top:.8rem}
+.fields{margin:1rem 0}
+.fields input{display:block;margin-top:.35rem;width:10.2rem}
+textarea{display:block;resize:vertical;width:100%;font:1rem/1.4 var(--display);margin:.5rem 0}
+#phase{font-size:1.12rem;font-weight:650}
+#photoBox{align-self:start;border:1px solid var(--frame);background:var(--muted);padding:.2rem;max-width:100%}
+#photo,#loupe{width:100%;height:auto;display:block}
+#photo{touch-action:manipulation;cursor:crosshair}
+.zoom{margin:.75rem auto;width:min(100%,13rem);border:1px solid var(--frame)}
+footer{padding:.5rem 0 calc(1.5rem + env(safe-area-inset-bottom))}
+@media(prefers-color-scheme:dark){:root{--base:#131c27;--panel:#1b2938;--ink:#e6edf6;--dim:#bdcad8;--frame:#687d94;--line:#465974;--blue:#96bafa;--pale:#243e5c;--muted:#253548;--on:#7addc0;--bad:#ffad90;--danger:#482b2a;--warn:#ffdb8a;--care:#47381d;--focus:#ffa980;color-scheme:dark}}
+@media(max-width:62rem){.pair{grid-template-columns:minmax(0,1fr) 18rem;gap:1rem}aside{padding:1rem}.nav button{padding:.5rem .65rem}}
+@media(max-width:52rem){.pair,.two{grid-template-columns:minmax(0,1fr)}.pair{gap:1rem}.two{gap:.4rem}#closeup{max-width:14rem}#detailPhoto{max-width:14rem}#setup .two{gap:1.15rem}#detail{align-self:stretch}.lead{margin-top:1.1rem}}
+@media(max-width:32rem){.wrap{padding-inline:max(.9rem,env(safe-area-inset-left)) max(.9rem,env(safe-area-inset-right))}.lead{gap:.9rem}.actions{width:100%}.actions select{width:100%}button,select,input{font-size:1rem;min-height:48px}button{padding:.56rem .78rem}.key .group{gap:.6rem}td,th{padding-inline:.55rem}#filters button{font-size:.9rem;min-height:46px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.fields label{display:grid;align-self:stretch;align-items:end}.fields input{width:100%}}
+
+button[aria-busy=true]{cursor:wait}
+select,#pinID,.title,.group,.pair>*{min-width:0}
+input[type=number],select,button{min-height:44px}
+h1,h2{scroll-margin-top:1rem;text-wrap:balance}
+p{text-wrap:pretty}
+td,th{font-variant-numeric:tabular-nums}
+@media screen and (pointer:coarse){button,select{min-height:48px}}
+@media screen{tbody tr{content-visibility:auto;contain-intrinsic-size:auto 52px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#pinID{scroll-margin-top:1.4rem}
+#returnList{display:none}
+@media screen{
+ #sheet{overscroll-behavior-x:contain}
+ #sheet tbody th,#sheet thead th:first-child{position:sticky;left:0;background:var(--base);z-index:1}
+ #sheet thead th:first-child{background:var(--muted)}
+ #sheet tr.selected th{background:var(--pale)}
+ #returnList{display:block;margin:.85rem 0 0;width:100%}
+ #targetsJump[hidden]{display:none}
+ #summaryLabel{scroll-margin-top:1.2rem}
+ #sheet td:nth-child(3){color:var(--ink);font-weight:615}
+ #sheet .selected td:nth-child(3){color:var(--blue)}
+}
+@media screen and (max-width:46rem){
+ #sheet td,#sheet th{padding-inline:.47rem}
+ #sheet :is(td,th):nth-child(n+5){display:none}
+}
+@media screen and (max-width:24rem){
+ #sheet td,#sheet th{padding-inline:.33rem;font-size:.87rem}
+ #sheet tbody button{padding:.42rem;font-size:.92rem}
+}
+@media screen and (max-width:21rem){#sheet :is(td,th):nth-child(4){display:none}}
+@media screen and (pointer:coarse){#diagram .pad-hit{r:4.2px}}
+@page{size:A4;margin:10mm}
+@media print{
+:root{--base:#fff;--panel:#fff;--ink:#142234;--dim:#334558;--frame:#91a0ad;--line:#ced8df;--blue:#174097;--pale:#ebf1ff;--muted:#e8edf1;--on:#0d564d;--bad:#99210f;--danger:#fff;--warn:#774900;--care:#fff;color-scheme:light}
+body{background:white;color:var(--ink);font-size:9pt;line-height:1.25}
+header,#bench>div button,button,#filters,.nav,#setup,.manual,#align,.actions,footer,.skip{display:none!important}
+.lead{margin:0 0 3mm;display:flex;align-items:end}
+.lead:after{content:"Probe Imprint 82    /    mm";font:8pt var(--display)}
+h1{font-size:15pt;letter-spacing:-.03em}h2,#pinID{font-size:11pt}
+.tag{font-size:8.5pt}
+.wrap{max-width:100%;padding:0}
+.pair{grid-template-columns:minmax(0,61fr) minmax(0,39fr);gap:5mm}
+#detail{padding:3mm;align-self:start}
+#detail #reason{margin:.6mm 0 2mm}
+#values{gap:1mm;line-height:1.22}
+#detail .readout{padding:1.25mm 0}
+#detail .readout strong{font-size:10pt}
+#closeup,#detailPhoto{max-width:41mm;margin:1mm auto}
+.key{padding:1.5mm 0}
+.sub,.key,#register,dd,dt,#pinStatus{font-size:8pt}
+.key .group{gap:2.6mm}
+#calibration{margin:3mm 0;padding:0}
+#calibration summary{min-height:0;padding:1mm 0;font-size:9pt;list-style:none}
+#calibration .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:6mm;line-height:1.28;padding:0 0 1mm}
+#calStats dl{margin:0;gap:.25mm 2mm}
+#calStats dd,#calStats dt{padding:.4mm 0}
+#calibration p{font-size:8pt;margin:0 0 2mm}
+#sheet{overflow:visible;margin:1mm 0 0}
+#sheet tbody th button{display:block!important;border:none;box-shadow:none;text-decoration:none;line-height:1.25}
+#sheet td,#sheet th,#sheet thead th,#sheet button{font-size:8pt;padding:1mm .9mm;min-height:0}
+#sheet button{padding:0}
+.pair,tbody tr,#calibration{break-inside:avoid}
+.observations>.row,thead{break-after:avoid}
+.drawing,thead,.selected{print-color-adjust:exact}
+}
+
+.drawing .tap:focus-visible .halo{stroke:var(--focus);stroke-dasharray:.4 .25}
+#diagram .paper-label{fill:#102349;paint-order:stroke;stroke:#fafafa;stroke-width:.32px;font-weight:620}
+.paper-tools{margin-top:.7rem}
+.paper-tools button{font-size:.9rem}
+#guideLabel:not([hidden]){display:flex;align-items:center;gap:.4rem;min-height:44px;cursor:pointer}
+#guides{min-height:auto;cursor:pointer;width:1.16rem;height:1.16rem;accent-color:var(--blue)}
+#paperHint{margin-block:.7rem}
+@media print{.paper-tools,#paperHint,#targetsJump{display:none!important}}
+#surveyNote{margin:.75rem 0 1rem;padding:.8rem .95rem;background:var(--care);border-left:4px solid currentColor;color:var(--warn);font-variant-numeric:tabular-nums;line-height:1.5}
+@media print{#surveyNote{font-size:8pt;padding:1mm 2mm;margin:0 0 2mm;line-height:1.25}}
+
+.pair-link{min-height:44px;display:inline-flex;align-items:center;color:var(--blue);font-weight:600;text-underline-offset:.18rem}
+.pair-link:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to contact map</a>
+<header><div class="wrap row head">
+<div class="title"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="18" r="12"/><circle cx="23" cy="15" r="3" fill="currentColor"/><path d="M18 0v11m0 14v11M0 18h11m14 0h11"/></svg>Probe Imprint <span>82</span></div>
+<div class="group actions">
+<label for="example" class="sr">Choose sample or photo</label>
+<select id="example" name="view" autocomplete="off"><option value="shift">Sample: shifted pin</option><option value="flat">Sample: close fit</option><option value="slip">Sample: paper slip</option><option value="missing">Sample: missing mark</option><option value="double">Sample: double mark</option><option value="extra">Sample: extra mark</option><option id="current" value="photo" disabled>Current photo</option></select>
+<input id="picture" name="gauge_photo" autocomplete="off" aria-label="Impression photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+<button id="load" class="primary"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M2 6h4l2-3h4l2 3h4v11H2z"/><circle cx="10" cy="11" r="3.2"/></svg>Open photo</button>
+<button id="setupButton" aria-controls="setup" aria-expanded="false">Setup</button>
+</div>
+</div></header>
+<main class="wrap" id="work">
+<noscript>Turn on JavaScript to read marks in this file. The reader works offline.</noscript>
+<div id="progressNotice" class="sr" role="status"></div><div id="alert" role="alert" hidden></div>
+<section id="setup" hidden aria-labelledby="setupLabel">
+<div class="row"><h2 id="setupLabel" tabindex="-1">Targets and tolerances</h2><button id="closeSetup">Close</button></div>
+<div class="two">
+<div>
+<p>Use a de-energized fixture. Position the clipped corner at the upper left. The origin is the lower left, with X to the right and Y up. All dimensions are in millimetres.</p>
+<div class="group fields">
+<label for="tip">Tip diameter<input id="tip" name="tip_mm" autocomplete="off" type="number" min="0.15" max="1.2" step="any" inputmode="decimal" required></label>
+<label for="allow">Extra allowance<input id="allow" name="allowance_mm" autocomplete="off" type="number" min="0" max="2" step="any" inputmode="decimal" required></label>
+</div>
+<p class="sub">Use the diameter of the contact footprint. Include any unmeasured play, height error and film spread in the allowance. The starting values are examples.</p>
+</div>
+<div>
+<label for="csvText">Target list</label>
+<textarea spellcheck="false" autocomplete="off" autocapitalize="off" maxlength="16000" id="csvText" name="targets" rows="6"></textarea>
+<div class="group"><input type="file" accept=".csv,text/csv" id="csvFile" name="pin_list" autocomplete="off" aria-label="CSV target list" hidden><button id="csvImport">Load CSV</button><button id="reset">Restore sample</button><button id="apply" class="primary">Apply setup</button></div>
+<p id="setupError" tabindex="-1" role="alert"></p>
+</div>
+</div>
+</section>
+<section id="align" hidden aria-labelledby="alignLabel">
+<div class="row"><h1 id="alignLabel" tabindex="-1">Locate the four large holes</h1><button id="cancel">Cancel</button></div>
+<p>Start beside the clipped corner. Select A, B, C and D clockwise. Keep the entire gauge in the photo with the contact face up. Use an unmirrored image.</p>
+<div class="pair">
+<div id="photoBox"><canvas id="photo" width="1000" height="760" tabindex="0" aria-describedby="aimInstructions" role="img" aria-label="Select the four registration holes clockwise"></canvas></div>
+<aside>
+<div id="phase" role="status"></div>
+<div class="zoom"><canvas id="loupe" width="300" height="300" aria-label="Magnified area around the cursor" role="img"></canvas></div>
+<p class="sub" id="aimInstructions">Tap a hole to mark it. For fine control, move the crosshair with the arrow keys and press Enter. Hold Shift to move faster.</p>
+<div class="group"><button id="undo">Undo</button><button id="again">Start over</button><button id="measure" class="primary">Read marks</button></div>
+<p id="photoError" tabindex="-1" role="alert"></p>
+</aside>
+</div>
+</section>
+<div id="bench">
+<div class="row lead"><div><div class="tag" id="type"></div><h1>Contact map</h1></div>
+<div class="group"><button id="realign">Set corners</button><button id="forget" hidden>Clear photo</button><button id="save">Save CSV</button><button id="paper">Print</button></div></div>
+<div class="fault" id="fault" role="alert" hidden></div>
+<p id="surveyNote" role="status" hidden></p>
+<div class="pair">
+<section aria-label="Carrier drawing">
+<div class="drawing" id="diagram"></div>
+<div class="row paper-tools">
+<div class="group" role="group" aria-label="Carrier view"><button id="mapView" aria-pressed="true">Map</button><button id="sheetView" aria-pressed="false">Paper</button></div>
+<label id="guideLabel" hidden><input id="guides" type="checkbox" checked>Outlines</label>
+</div>
+<p id="paperHint" hidden class="sub" aria-live="polite"></p>
+<div class="row key" id="mapKey">
+<div class="group"><span><i class="ring"></i>Target pad</span><span><i class="dot"></i>Probe tip</span><span><i class="dash"></i>Check mark</span></div>
+<span>Contact side · mm</span>
+</div>
+<div id="register" class="row"></div>
+</section>
+<aside id="detail" aria-labelledby="pinID">
+<div class="row"><h2 id="pinID" tabindex="-1"></h2><span id="pinStatus"></span></div>
+<div class="group modes" role="group" aria-label="Detail view"><button id="fitView">Tip fit</button><button id="inkView">Impression</button></div>
+<div id="closeup"></div>
+<canvas id="detailPhoto" width="560" height="356" hidden role="img" aria-label="Local impression"></canvas>
+<div class="row readout"><span>Edge margin</span><strong id="edge"></strong></div>
+<p id="reason" class="sub"></p>
+<dl id="values"></dl>
+<div class="row nav"><button id="back">Previous</button><span id="progress" class="mono"></span><button id="forward">Next</button></div>
+<div id="targetsJump" hidden><button id="returnList">Back to targets</button></div>
+</aside>
+</div>
+<div id="announce" class="sr" aria-live="polite" aria-atomic="true"></div>
+<details id="calibration"><summary>Registration, drift and error budget</summary>
+<div class="two"><div id="calStats"></div><div><p id="equation"></p>
+<p>The reader compares a round tip with a round pad. A positive margin puts the nominal tip inside the pad. The border band covers the allowance, the largest hole offset, the largest paper offset and 1.2 pixels at the lowest measured density.</p>
+<p>Drift is the median X and Y shift across at least four readable marks. It stays in the measurements.</p></div></div>
+</details>
+<section class="observations" aria-labelledby="summaryLabel">
+<div class="row"><h2 id="summaryLabel">Targets</h2><div id="filters" class="group" role="group" aria-label="Filter by result"></div></div>
+<div id="sheet" role="region" tabindex="0" aria-labelledby="summaryLabel">
+<table><thead><tr><th scope="col">Pin</th><th scope="col">Result</th><th scope="col">Margin</th><th scope="col">Offset</th><th scope="col">X</th><th scope="col">Y</th><th scope="col">Pad Ø</th><th scope="col">ΔX</th><th scope="col">ΔY</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+</section>
+</div>
+<details class="manual"><summary>Take an impression and read it</summary>
+<div class="two">
+<div>
+<h2>At the bench</h2>
+<ol>
+<li>Isolate the fixture from power. Check the pin pitch, travel and the actual stack height before pressing. Leave the stencil and desk nest off the fixture.</li>
+<li>Tape a 60 × 36 mm white slip to the contact face of the carrier. Shade J and K through the stencil. Remove the stencil. Lay the transfer film coated side down over the slip.</li>
+<li>Close the fixture once. Remove the film but keep the slip taped down. Seat the carrier on the dark nest with the clipped corner at the upper left.</li>
+<li>Take a straight-on photo in diffuse light. Include all eight holes. Open a JPEG, PNG or WebP file, up to 24 megapixels and 64 MB. The reader processes the file in this tab.</li>
+</ol>
+</div>
+<div>
+<h2>Reading the marks</h2>
+<p>Enter the expected pad centres under Setup. Space targets at least 5.5 mm apart, inside X 18–64 and Y 15–39. Each pad needs one dark, isolated mark near its centre.</p>
+<p>Choose Paper to inspect the slip. Diamonds flag dark spots between targets. A speck of dirt can look like a contact. Turn off Outlines and check the photo. Look along the outer 2 mm of the slip, beyond the scan.</p>
+<p>Select a pad and choose Impression for a closer look. Inspect blank and double marks by hand. The spot check leaves the pin readings unchanged.</p>
+<p>This gauge is a design study. The examples use synthetic images. Check a finished gauge against a known reference. An impression shows where the tip touched. Test continuity separately.</p>
+</div>
+</div>
+</details>
+<footer>
+<div class="row">
+<div class="group">
+<a href="index.html" class="pair-link" target="_blank" rel="noopener noreferrer">See the assembly</a>
+<a href="camera-card.pdf" class="pair-link" target="_blank" rel="noopener noreferrer">Camera card (PDF)</a>
+<a href="sample.csv" class="pair-link" download>Sample targets (CSV)</a>
+</div>
+<span>Documents open in a new tab.</span>
+</div>
+<p>OpenAI Codex helped with the design, code, tests, drawings and text.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const Spec={
+  "name": "Probe Imprint 82",
+  "width": 82,
+  "height": 54,
+  "clip": 4,
+  "plate": 1.4,
+  "stencil": 2,
+  "locator_left": [
+    5.5,
+    27
+  ],
+  "locator_right": [
+    76.5,
+    27
+  ],
+  "bore": 3.1,
+  "slot_length": 4.1,
+  "stand_margin": 7,
+  "stand_base": 4,
+  "lip": 1,
+  "fit": 0.25,
+  "post_hole": 3.06,
+  "notch_width": 18,
+  "notch_depth": 3,
+  "window": [
+    18,
+    15,
+    46,
+    24
+  ],
+  "paper": [
+    11,
+    9,
+    60,
+    36
+  ],
+  "outer": [
+    [
+      "A",
+      5,
+      49
+    ],
+    [
+      "B",
+      77,
+      49
+    ],
+    [
+      "C",
+      77,
+      5
+    ],
+    [
+      "D",
+      5,
+      5
+    ]
+  ],
+  "checks": [
+    [
+      "E",
+      27,
+      49
+    ],
+    [
+      "F",
+      76.5,
+      37
+    ],
+    [
+      "G",
+      52,
+      5
+    ],
+    [
+      "H",
+      5.5,
+      16
+    ]
+  ],
+  "paper_marks": [
+    [
+      "J",
+      15,
+      41
+    ],
+    [
+      "K",
+      67,
+      13
+    ]
+  ],
+  "outer_dia": 2.4,
+  "check_dia": 1.6,
+  "mark_dia": 1.8,
+  "probe_dia": 0.4,
+  "allowance": 0.2,
+  "layout": [
+    [
+      "P01",
+      21,
+      36,
+      2.4
+    ],
+    [
+      "P02",
+      29,
+      36,
+      2
+    ],
+    [
+      "P03",
+      37,
+      36,
+      2
+    ],
+    [
+      "P04",
+      54,
+      36,
+      2.8
+    ],
+    [
+      "P05",
+      61,
+      32,
+      2.2
+    ],
+    [
+      "P06",
+      23,
+      25,
+      1.8
+    ],
+    [
+      "P07",
+      33,
+      27,
+      2.4
+    ],
+    [
+      "P08",
+      45,
+      27,
+      1.8
+    ],
+    [
+      "P09",
+      54,
+      24,
+      2
+    ],
+    [
+      "P10",
+      27,
+      18,
+      2.4
+    ],
+    [
+      "P11",
+      39,
+      18,
+      2
+    ],
+    [
+      "P12",
+      59,
+      18,
+      2
+    ]
+  ]
+}
+;
+/* Geometry in this module uses millimetres on the contact face, with Y up.
+   Pixel coordinates start at the upper left. Pixel centres are (i+.5,j+.5). */
+const Imprint = (() => {
+  "use strict";
+  const length = (p, q) => Math.hypot(p[0]-q[0],p[1]-q[1]);
+  const mid = a => {
+    const v = a.slice().sort((a,b)=>a-b);
+    return (v[(v.length-1)>>1]+v[v.length>>1])/2;
+  };
+  function matrix(a,b) {
+    const M = [];
+    for (let i=0;i<4;i++) {
+      const [x,y] = a[i], [u,v] = b[i];
+      M.push([x,y,1,0,0,0,-u*x,-u*y,u],[0,0,0,x,y,1,-v*x,-v*y,v]);
+    }
+    for (let i=0;i<8;i++) {
+      let r=i;
+      for (let j=i+1;j<8;j++) if (Math.abs(M[j][i])>Math.abs(M[r][i])) r=j;
+      [M[r],M[i]]=[M[i],M[r]];
+      const w=M[i][i];
+      if (!Number.isFinite(w)||Math.abs(w)<1e-10) throw Error("Check the order of the four corner holes.");
+      for (let k=8;k>=i;k--) M[i][k]/=w;
+      for (let j=0;j<8;j++) if(j!==i) {
+        const s=M[j][i];
+        for (let k=i;k<9;k++) M[j][k]-=s*M[i][k];
+      }
+    }
+    return M.map(t=>t[8]);
+  }
+  function project(t,p) {
+    const [x,y]=p;
+    const d=t[6]*x+t[7]*y+1;
+    if (!Number.isFinite(d)||d<1e-7) throw Error("The four corners do not describe a flat gauge.");
+    return [(t[0]*x+t[1]*y+t[2])/d,(t[3]*x+t[4]*y+t[5])/d];
+  }
+  function scales(t,p) {
+    const q=project(t,p);
+    const r=project(t,[p[0]+1,p[1]]), s=project(t,[p[0],p[1]+1]);
+    const x=r[0]-q[0],y=r[1]-q[1],u=s[0]-q[0],v=s[1]-q[1];
+    const ab=Math.hypot(x+v,u-y),cd=Math.hypot(x-v,u+y);
+    return [Math.abs(ab-cd)/2,(ab+cd)/2];
+  }
+  function verifyLayout(cfg,rows) {
+    if (!Array.isArray(rows)||!rows.length||rows.length>90) throw Error("Use 1 to 90 target rows.");
+    let labels=new Set();
+    for (let i=0;i<rows.length;i++) {
+      const [id,x,y,d]=rows[i];
+      if (!/^[A-Za-z][A-Za-z0-9_.-]{0,23}$/.test(id)||labels.has(id)||rows[i].length!==4)
+        throw Error("Each target needs a unique short label starting with a letter. Check row "+(i+2)+".");
+      labels.add(id);
+      if (![x,y,d].every(Number.isFinite)||d<.6||d>4) throw Error(id+": pad diameter must be 0.6 to 4 mm.");
+      if (x<18||x>64||y<15||y>39) throw Error(id+": centre outside the gauge window. Use x 18–64 and y 15–39 mm.");
+      for(let k=0;k<i;k++) if(length([x,y],rows[k].slice(1))<5.5)
+        throw Error(id+" is too close to "+rows[k][0]+". Allow 5.5 mm between targets.");
+    }
+    return rows;
+  }
+  function parse(cfg,s) {
+    if (s.length>16000) throw Error("The target list is too long.");
+    const fields=s.replace(/^\uFEFF/,"").trim().split(/\r?\n/);
+    if (fields.shift().trim()!=="id,x_mm,y_mm,pad_diameter_mm")
+      throw Error("Start with id,x_mm,y_mm,pad_diameter_mm as in sample.csv.");
+    return verifyLayout(cfg,fields.map(row=>{
+      const [id,...v]=row.split(",").map(t=>t.trim());
+      return [id,...v.map(t=>/^\d+(\.\d+)?$/.test(t)?Number(t):NaN)];
+    }));
+  }
+  function grayscale(w,h,bytes) {
+    if (w<64||h<64||w*h>24000000||bytes.length!==4*w*h) throw Error("Use a photo up to 24 megapixels.");
+    const data=new Uint8Array(w*h);
+    for(let i=0;i<data.length;i++) {
+      const j=i*4; data[i]=Math.round(255-(255-((77*bytes[j]+150*bytes[j+1]+29*bytes[j+2])/256))*bytes[j+3]/255);
+    }
+    return {w,h,data};
+  }
+  // Local threshold, then one connected component. Two plausible dots are
+  // ambiguous even if one is closer to the nominal pad.
+  function findDot(photo,point,scale,type) {
+    const {w,h,data}=photo;
+    const params={corner:[3.2,1.7,3.35,1.75],check:[2.65,.96,2.1,1.1],
+      paper:[2.8,.5,2.5,1.38],pad:[2.6,.17,1.44,2.12]}[type];
+    const [span,dMin,dMax,drift]=params;
+    const r=Math.ceil(span*scale),n=2*r+1;
+    const x0=Math.floor(point[0])-r, y0=Math.floor(point[1])-r;
+    if (r>450||r<5||x0<0||x0+n>w||y0<0||y0+n>h) return {error:"Outside photo"};
+    const hist=new Uint32Array(256),patch=new Uint8Array(n*n);
+    let z=0;
+    for(let v=0;v<n;v++) for(let u=0;u<n;u++){
+      let value=data[(y0+v)*w+x0+u];hist[value]++;patch[z++]=value;
+    }
+    let bg=0,num=0;
+    while(bg<255 && (num+=hist[bg])<n*n*.73)bg++;
+    if (bg<82) return {error:"Field too dark"};
+    const floor=bg*.63;
+    const buf=new Int32Array(n*n);
+    const blobs=[];
+    for(let k=0;k<patch.length;k++) {
+      if(patch[k]>floor)continue;
+      let count=1,sx=0,sy=0,weight=0,left=n,top=n,right=0,bottom=0;
+      buf[0]=k;
+      // Mark visited sites by raising the sample above the threshold.
+      patch[k]=255;
+      const push=(idx)=>{if(patch[idx]<=floor){buf[count++]=idx;patch[idx]=255;}};
+      for(let t=0;t<count;t++){
+        const idx=buf[t], u=idx%n,v=(idx-u)/n;
+        const density=bg-data[(y0+v)*w+(x0+u)];
+        weight+=density;sx+=(u+.5)*density;sy+=(v+.5)*density;
+        left=Math.min(left,u);right=Math.max(right,u);
+        top=Math.min(top,v);bottom=Math.max(bottom,v);
+        if(u>0)push(idx-1);
+        if(u+1<n)push(idx+1);
+        if(v>0)push(idx-n);
+        if(v+1<n)push(idx+n);
+      }
+      const center=[x0+sx/weight,y0+sy/weight];
+      const diameter=Math.sqrt(4*count/Math.PI)/scale;
+      const aspect=(bottom-top+1)/(right-left+1);
+      if(count<4||diameter<dMin||length(center,point)>drift*scale)continue;
+      const irregular=diameter>dMax||aspect>2.3||aspect<.43||left===0||top===0||right===n-1||bottom===n-1||
+        count/((right-left+1)*(bottom-top+1))<.39;
+      blobs.push({center,diameter,irregular});
+    }
+    if(blobs.length>1)return {error:"Multiple marks"};
+    if(!blobs.length)return {error:"No mark"};
+    if(blobs[0].irregular)return {error:"Irregular mark"};
+    return blobs[0];
+  }
+  function read(cfg,photo,clicks,layout,tip=.4,allow=.2) {
+    verifyLayout(cfg,layout);
+    if(!Number.isFinite(tip)||tip<.15||tip>1.2||!Number.isFinite(allow)||allow<0||allow>2)
+      throw Error("Use a tip diameter from 0.15 to 1.20 mm and an extra allowance from 0 to 2 mm.");
+    if(clicks.length!==4||clicks.some(p=>p.length!==2||!p.every(Number.isFinite)))
+      throw Error("Select all four corner holes in order.");
+    const fixed=cfg.outer.map(row=>row.slice(1));
+    for(let i=0;i<4;i++){
+      const [x,y]=clicks[i], [u,v]=clicks[(i+1)%4], [a,b]=clicks[(i+2)%4];
+      if ((u-x)*(b-v)-(v-y)*(a-u)<=0) throw Error("Mirrored photo or wrong corner order. Use A, B, C, D clockwise from the clipped corner.");
+    }
+    function getScale(t,p) {
+      const [min,max]=scales(t,p);
+      if(min<8||max>100||max/min>1.35)throw Error("Retake the photo square to the gauge. Fill the frame and resolve at least 8 pixels per mm.");
+      return (min+max)/2;
+    }
+    const first=matrix(fixed,clicks);
+    const anchors=clicks.map((point,i)=>{
+      const dot=findDot(photo,point,getScale(first,fixed[i]),"corner");
+      if(dot.error)throw Error(cfg.outer[i][0]+": "+dot.error+". Click the centre of each large corner hole.");
+      return dot.center;
+    });
+    const fwd=matrix(fixed,anchors),inv=matrix(anchors,fixed);
+    const samples=fixed.map(p=>getScale(fwd,p));
+    const density=Math.min(...samples);
+    if (Math.max(...samples)>1.40*density) throw Error("The photo has too much perspective. Hold the camera parallel to the carrier.");
+    function measure(row,type) {
+      const [id,x,y,d]=row;
+      const ref=[x,y], aim=project(fwd,ref);
+      const dot=findDot(photo,aim,getScale(fwd,ref),type);
+      if(dot.error)return {id,ref,d,aim,error:dot.error};
+      const got=project(inv,dot.center);
+      const dx=got[0]-x,dy=got[1]-y;
+      return {id,ref,d,aim,got,px:dot.center,dx,dy,offset:Math.hypot(dx,dy),size:dot.diameter};
+    }
+    const controls=cfg.checks.map(q=>measure(q,"check"));
+    const witnesses=cfg.paper_marks.map(q=>measure(q,"paper"));
+    const check=Math.max(...controls.map(t=>t.offset??0));
+    const shift=Math.max(...witnesses.map(t=>t.offset??0));
+    let fault="";
+    for (const t of controls.concat(witnesses)) if(t.error&&!fault)fault=t.id+": "+t.error+". Check the marker pattern and retake the photo.";
+    if (!fault&&check>.18)fault="Check holes disagree by "+check.toFixed(2)+" mm. Inspect the gauge and retake the photo.";
+    if (!fault&&shift>.30)fault="Paper mark offset: "+shift.toFixed(2)+" mm. Check the stencil and tape, then repeat the impression.";
+    const budget=allow+check+shift+1.2/density;
+    const pads=layout.map(row=>{
+      const p=measure(row,"pad");
+      if(fault)return {...p,status:"blocked"};
+      if(p.error)return {...p,status:"unread"};
+      const margin=(p.d-tip)/2-p.offset;
+      return {...p,margin,status:margin>budget?"inside":margin< -budget?"overhang":"border"};
+    });
+    const seen=pads.filter(q=>!q.error);
+    const drift=seen.length>=4&&!fault?[mid(seen.map(p=>p.dx)),mid(seen.map(p=>p.dy))]:null;
+    for (const p of seen) if (drift) p.residual=length([p.dx,p.dy],drift);
+    const counts={inside:0,border:0,overhang:0,unread:0,blocked:0};
+    for (const item of pads) counts[item.status]++;
+    return {fwd,inv,anchors,density,check,shift,fault,budget,allow,tip,pads,controls,witnesses,counts,drift};
+  }
+  return {read,parse,matrix,project,findDot,grayscale,verifyLayout,scales};
+})();
+if (typeof module!=="undefined"&&module.exports) module.exports=Imprint;
+
+/* Test images are generated in memory. The forward map is independent of the reader. */
+const GaugeSamples = (() => {
+  "use strict";
+  function random32(seed) {
+    let v=seed|0;
+    return () => {v^=v<<13;v^=v>>>17;v^=v<<5;return (v>>>0)/4294967296;};
+  }
+  function make(config,seed=57,kind="shift",rows=config.layout,regime="trial") {
+    const rnd=random32(seed), uni=(a,b)=>a+(b-a)*rnd();
+    const scale=uni(10.8,14.0),theta=uni(-.105,.105),phi=uni(-.03,.03);
+    const ax=uni(-.0013,.0013),ay=uni(-.0013,.0013);
+    const kx=scale*Math.cos(theta), ky=scale*Math.sin(theta), aspect=uni(.945,1.03);
+    const w=1440,h=1000, px=uni(700,740),py=uni(481,519);
+    const bend=regime==="shifted"?uni(-.0017,.0017):0;
+    const map=(x,y)=>{
+      const u=x-41,v=27-y;
+      let z=1+ax*u+ay*v;
+      z/=1+bend*(u*u+v*v)/1600;
+      return [px+(kx*u+(phi*kx-ky)*v)/z,py+(ky*u+aspect*kx*v)/z];
+    };
+    const paper=kind==="slip"?[.57,-.41]:[uni(-.04,.04),uni(-.04,.04)];
+    const drift=[uni(.04,.21),uni(-.18,.14)];
+    const data=new Uint8Array(w*h);
+    const field=uni(176,236);
+    for(let v=0;v<h;v++) data.fill(Math.round(field*(.86+.13*v/h)),v*w,(v+1)*w);
+    function dot(x,y,dia,ink=38) {
+      const [cx,cy]=map(x,y);
+      const [ux,uy]=map(x+1,y);
+      const [vx,vy]=map(x,y+1);
+      const scaleX=Math.hypot(ux-cx,uy-cy),scaleY=Math.hypot(vx-cx,vy-cy);
+      const size=Math.ceil(Math.max(scaleX,scaleY)*dia*.65+3);
+      const rim=regime==="shifted"?uni(.7,1.8):.8;
+      for(let v=Math.floor(cy)-size;v<cy+size;v++)for(let u=Math.floor(cx)-size;u<cx+size;u++) {
+        const i=v*w+u;
+        let r=Math.hypot((u+.5-cx)/scaleX,(v+.5-cy)/scaleY);
+        const opacity=Math.max(0,Math.min(1,(dia*.5-r)*scale/rim+.5));
+        data[i]=Math.max(0,Math.min(255,Math.round((1-opacity)*data[i]+opacity*ink+uni(-9,9))));
+      }
+    }
+    for(const [,x,y]of config.outer)dot(x,y,config.outer_dia);
+    for(const [id,x,y]of config.checks)if(!(kind==="lost"&&id==="G"))dot(x+(kind==="bow"&&id==="F"?.45:0),y,config.check_dia);
+    for(const [,x,y]of config.paper_marks)dot(x+paper[0],y+paper[1],uni(1.2,1.7),uni(18,67));
+    const truth=[];
+    rows.forEach(([id,x,y,d],i)=>{
+      const ang=uni(0,2*Math.PI), r=uni(.02,.11);
+      let dx=drift[0]+r*Math.cos(ang),dy=drift[1]+r*Math.sin(ang);
+      if(kind!=="flat"&&i===2){dx=1.41;dy=.17;}
+      if(kind!=="flat"&&i===6){dx=.75;dy=.37;}
+      const absent=(kind==="missing"&&i===5), twin=(kind==="double"&&i===4);
+      if(!absent)dot(x+dx+paper[0],y+dy+paper[1],uni(.37,.69),uni(8,57));
+      if(twin)dot(x-.94,y+.65,.46);
+      truth.push({id,x,y,d,dx,dy,absent,twin});
+    });
+    let corners=config.outer.map(([,x,y])=>map(x,y));
+    if(kind==="reverse")corners=corners.slice().reverse();
+    if(kind==="rotated")corners=corners.slice(2).concat(corners.slice(0,2));
+    const clicks=corners.map(([x,y])=>[x+uni(-4,4),y+uni(-4,4)]);
+    return {photo:{w,h,data},truth,paper,drift,clicks,corners,map,rows};
+  }
+  return {make,random32};
+})();
+if (typeof module!=="undefined"&&module.exports)module.exports=GaugeSamples;
+
+/* Survey the space between targets. Positions are for visual review; a
+   speck of dirt can look exactly like an impression. Never assign it a pin. */
+const PaperSurvey = (() => {
+  "use strict";
+  const left=13, top=43, ppm=16, width=56*ppm, height=32*ppm, tile=2*ppm;
+  const mm=(u,v)=>[left+(u+.5)/ppm,top-(v+.5)/ppm];
+  function survey(photo,reading) {
+    if(reading.fault)return {state:"blocked",spots:[]};
+    const {data,w,h}=photo, t=reading.fwd, n=width*height;
+    const inspect=()=>({state:"manual",spots:[]});
+    const gray=new Uint8Array(n), mask=new Uint8Array(n);
+    // Map only the inset rectangle. Tape and shadows often cover the edges.
+    for(let v=0;v<height;v++) {
+      const y=top-(v+.5)/ppm;
+      const tx=t[1]*y+t[2],ty=t[4]*y+t[5],tz=t[7]*y+1;
+      for(let u=0;u<width;u++) {
+        const x=left+(u+.5)/ppm, d=t[6]*x+tz;
+        const i=Math.floor((t[0]*x+tx)/d), j=Math.floor((t[3]*x+ty)/d);
+        if(!(d>0&&i>=0&&i<w&&j>=0&&j<h))return inspect();
+        gray[v*width+u]=data[j*w+i];
+      }
+    }
+    // Estimate paper white in each 2 mm square to follow gradual changes in light.
+    const hist=new Uint16Array(256);
+    let ink=0;
+    for(let y=0;y<height;y+=tile)for(let x=0;x<width;x+=tile) {
+      hist.fill(0);
+      for(let v=y;v<y+tile;v++)for(let u=x;u<x+tile;u++)hist[gray[v*width+u]]++;
+      let b=0,sum=0;
+      while(b<255&&(sum+=hist[b])<.85*tile*tile)b++;
+      if(b<82)return inspect();
+      for(let v=y;v<y+tile;v++)for(let u=x;u<x+tile;u++) {
+        const k=v*width+u;
+        if(gray[k]<b*.59){mask[k]=1;ink++;}
+      }
+    }
+    if(ink>n*.10)return inspect();
+    const queue=new Int32Array(ink),spots=[];
+    let large=false;
+    for(let k=0;k<n;k++) {
+      if(!mask[k])continue;
+      let total=1,sx=0,sy=0,lo=width,hi=0,bottom=0,roof=height;
+      mask[k]=0;queue[0]=k;
+      for(let r=0;r<total;r++){
+        const p=queue[r],u=p%width,v=(p-u)/width;
+        sx+=u;sy+=v;
+        lo=Math.min(lo,u);hi=Math.max(hi,u);roof=Math.min(roof,v);bottom=Math.max(bottom,v);
+        for(let j=Math.max(0,v-1);j<=Math.min(height-1,v+1);j++){
+          for(let i=Math.max(0,u-1);i<=Math.min(width-1,u+1);i++) {
+            const q=j*width+i;
+            if(mask[q]){mask[q]=0;queue[total++]=q;}
+          }
+        }
+      }
+      if(total<10)continue;
+      const [x,y]=mm(sx/total,sy/total);
+      const near=(q,r)=>Math.hypot(x-q.ref[0],y-q.ref[1])<=r;
+      const span=Math.max(hi-lo+1,bottom-roof+1)/ppm;
+      if(span>2.6){large=true;continue;}
+      if(reading.witnesses.some(q=>near(q,1.6)))continue;
+      if(reading.pads.some(q=>near(q,2.2)))continue;
+      if(span>1.6||lo===0||roof===0||hi===width-1||bottom===height-1){
+        large=true;continue;
+      }
+      spots.push({x,y,span});
+      if(spots.length>12)return inspect();
+    }
+    return {state:large?"manual":spots.length?"inspect":"none",spots};
+  }
+  return {survey};
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=PaperSurvey;
+
+
+const $=id=>document.getElementById(id);
+const label=(id,s)=>{$(id).textContent=s};
+const on=(id,handle)=>$(id).addEventListener("click",handle);
+const visible=(id,shouldShow)=>{$(id).hidden=!shouldShow};
+const fmt=(v,n=2)=>Number.isFinite(v)?v.toFixed(n):"—";
+const signed=v=>Number.isFinite(v)?(v>=.005?"+":"")+fmt(Math.abs(v)<.005?0:v):"—";
+const statusNames={inside:"Inside",overhang:"Overhang",unread:"Unread",border:"Border",blocked:"Blocked"};
+const header="id,x_mm,y_mm,pad_diameter_mm";
+const initial=[header,...Spec.layout.map(q=>q.join(","))].join("\n");
+let cfg={tip:Spec.probe_dia,allow:Spec.allowance,rows:Spec.layout,csv:initial};
+let source="shift",filePhoto=null,pending=null,manual=null,result,selected=2,filter="all";
+const svg=(view,title,body,role="img")=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+view+'" role="'+role+'" aria-label="'+title+'">'+body+'</svg>';
+const circ=(x,y,r,fill,stroke,width,extra="")=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'" '+extra+'/>';
+const path=(d,ink,width,attrs="")=>'<path d="'+d+'" fill="none" stroke="'+ink+'" stroke-width="'+width+'" '+attrs+'/>';
+const titleAt=(x,y,s,clas="",align="middle")=>'<text class="'+clas+'" x="'+x+'" y="'+y+'" text-anchor="'+align+'">'+s+'</text>';
+const color=status=>({overhang:"var(--bad)",border:"var(--warn)",inside:"var(--blue)"})[status]||"var(--dim)";
+const dash='stroke-dasharray=".54 .38"';
+let survey;
+let showPaper=false, guides=true, rectified=null;
+function paperImage(){
+  if(rectified)return rectified;
+  const {data,w,h}=currentImage.photo;
+  const canvas=document.createElement("canvas");
+  // This layer is a visual check. All measured positions use the original image.
+  const scale=20;
+  canvas.width=60*scale;canvas.height=36*scale;
+  const ctx=canvas.getContext("2d"),pixels=ctx.createImageData(canvas.width,canvas.height);
+  for(let j=0;j<canvas.height;j++)for(let i=0;i<canvas.width;i++){
+    const [u,v]=Imprint.project(result.fwd,[11+(i+.5)/scale,45-(j+.5)/scale]);
+    const p=4*(j*canvas.width+i);
+    const l=u>=0&&u<w&&v>=0&&v<h?data[Math.floor(v)*w+Math.floor(u)]:225;
+    pixels.data[p]=pixels.data[p+1]=pixels.data[p+2]=l;pixels.data[p+3]=255;
+  }
+  ctx.putImageData(pixels,0,0);
+  rectified=canvas.toDataURL("image/png");
+  canvas.width=canvas.height=1;
+  return rectified;
+}
+function setPaper(state){
+  showPaper=state;
+  $("mapView").setAttribute("aria-pressed",String(!showPaper));
+  $("sheetView").setAttribute("aria-pressed",String(showPaper));
+  $("diagram").classList.toggle("paper-view",showPaper);
+  visible("guideLabel",showPaper);
+  visible("paperHint",showPaper);
+  visible("mapKey",!showPaper);
+  if(showPaper){
+    const hint=survey.spots.length&&guides?"Diamonds mark spots between targets. Turn off Outlines to inspect the paper.":"Inspect the whole slip. When Outlines is on, squares mark J and K.";
+    label("paperHint",hint);
+  }
+}
+on("mapView",()=>{setPaper(false);draw()});
+on("sheetView",()=>{setPaper(true);draw()});
+$("guides").addEventListener("change",()=>{guides=$("guides").checked;setPaper(showPaper);draw()});
+
+function closestPin(event,point){
+  // A finger can touch two enlarged hit areas. Use the nearer centre.
+  if(!event.detail)return point;
+  const svg=$("diagram").querySelector("svg");
+  const m=svg.getScreenCTM();
+  if(!m)return point;
+  const pos=new DOMPoint(event.clientX,event.clientY).matrixTransform(m.inverse());
+  let nearest=point,best=Infinity;
+  result.pads.forEach((p,i)=>{
+    const d=Math.hypot(p.ref[0]-pos.x,54-p.ref[1]-pos.y);
+    if(d<best){best=d;nearest=i;}
+  });
+  return nearest;
+}
+
+function draw(){
+  let body='<defs><pattern id="grid" patternUnits="userSpaceOnUse" width="5" height="5" x="0" y="4"><path d="M0 0H5V5" fill="none" stroke="var(--line)" stroke-width=".135"/></pattern></defs>';
+  body+='<path d="M4 0H82V54H0V4Z" fill="var(--muted)" stroke="var(--ink)" stroke-width=".21"/>';
+  body+='<rect x="11" y="9" width="60" height="36" fill="var(--panel)" stroke="var(--frame)" stroke-width=".15"/>';
+  body+='<rect x="11" y="9" width="60" height="36" fill="url(#grid)"/>';
+  body+='<rect x="18" y="15" width="46" height="24" fill="none" stroke="var(--frame)" stroke-width=".15" stroke-dasharray=".5 .5"/>';
+  for(let x=0;x<=80;x+=5) {
+    body+=path("M"+x+" 54.65v"+(x%10===0?".85":".4"),"var(--dim)",.12);
+    if(x%10===0)body+=titleAt(x,57.2,x,"ruler");
+  }
+  for(let y=0;y<=50;y+=5) {
+    body+=path("M-.65 "+(54-y)+"h"+(y%10===0?"-.85":"-.4"),"var(--dim)",.12);
+    if(y%10===0)body+=titleAt(-2.1,54.48-y,y,"ruler","end");
+  }
+  body+=titleAt(-2.6,.26,"Y","heavy")+titleAt(84.1,57.2,"X","heavy");
+  body+=path("M-2.6 2.85v-1.8m-.5.6.5-.6.5.6M81.3 56.75h1.6m-.6-.5.6.5-.6.5","var(--blue)",.16);
+  body+=circ(5.5,27,1.55,"var(--panel)","var(--dim)",.16);
+  body+='<rect x="74.45" y="25.45" width="4.1" height="3.1" rx="1.55" fill="var(--panel)" stroke="var(--dim)" stroke-width=".16"/>';
+  for(const [name,x,y] of Spec.outer){
+    body+=circ(x,54-y,1.2,"var(--ink)","none",0);
+    body+=titleAt(x<41?x+2.6:x-2.6,54-y+.53,name,"heavy");
+  }
+  for(const [name,x,y] of Spec.checks.concat(Spec.paper_marks)){
+    const k=x<50?1:-1;
+    body+=circ(x,54-y,name==="J"||name==="K"?.9:.8,"var(--panel)","var(--dim)",.21,dash);
+    body+=path("M"+(x-.48)+" "+(54-y)+"h.96m-.48-.48v.96","var(--dim)",.15);
+    body+=titleAt(x+2.1*k,54-y+.45,name,"ruler");
+  }
+  if(showPaper){
+    body+='<image x="11" y="9" width="60" height="36" href="'+paperImage()+'" preserveAspectRatio="none"/>';
+    if(guides)for(const [id,x,y] of Spec.paper_marks){
+      body+='<rect x="'+(x-1.35)+'" y="'+(54-y-1.35)+'" width="2.7" height="2.7" fill="none" stroke="#193f9e" stroke-width=".16"/>';
+      body+=titleAt(x+(x<41?2.4:-2.4),54.5-y,id,"paper-label");
+    }
+  }
+  const order=result.pads.map((_,i)=>i).sort((a,b)=>(a===selected)-(b===selected));
+  for(const i of order){
+    const pin=result.pads[i],x=pin.ref[0],y=54-pin.ref[1],mark=pin.got,active=i===selected;
+    const ink=color(pin.status),short=pin.id.length<=6?pin.id:String(i+1);
+    body+='<g role="button" tabindex="0" aria-pressed="'+active+'" data-pin="'+i+'" aria-label="'+pin.id+', '+statusNames[pin.status]+'" class="tap">';
+    if(showPaper){
+      if(guides){
+        body+=circ(x,y,pin.d/2,"none","#fff",.32);
+        body+=circ(x,y,pin.d/2,"none","#193f9e",.16,dash);
+        body+=titleAt(x,y+3.85,short,"paper-label");
+      }
+      body+=circ(x,y,2.46,"none",active&&guides?"#193f9e":"none",.23,'class="halo"');
+    } else {
+    body+=circ(x,y,2.51,active?"var(--pale)":"none",active?"var(--blue)":"transparent",.18,'class="halo"');
+    body+=circ(x,y,pin.d/2,"var(--panel)","var(--blue)",.18);
+    if(mark&&!result.fault){
+      const u=mark[0],v=54-mark[1];
+      body+=path("M"+x+" "+y+"L"+u+" "+v,ink,.15);
+      body+=circ(u,v,cfg.tip/2,ink,"var(--ink)",.08);
+      if(pin.status==="border")body+=circ(u,v,.6,"none",ink,.16,'stroke-dasharray=".36 .21"');
+      if(pin.status==="overhang")body+=path("M"+u+" "+(v-.95)+"l.8 1.45h-1.6Z",ink,.18);
+    }else if(!result.fault)body+=path("M"+(x-.48)+" "+(y-.48)+"l.96 .96m0-.96-.96 .96","var(--dim)",.21);
+    body+=titleAt(x,y+3.96,short,active?"heavy":"");
+    }
+    body+=circ(x,y,2.68,"transparent","none",0,'class="pad-hit"')+"</g>";
+  }
+  if(!showPaper||guides)for(const spot of survey.spots){
+    const x=spot.x,y=54-spot.y;
+    const d="M"+x+" "+(y-1.6)+"l1.6 1.6-1.6 1.6-1.6-1.6Z";
+    body+=path(d,"#fff",.55,'pointer-events="none"');
+    body+=path(d,showPaper?"#a22913":"var(--bad)",.30,'pointer-events="none" class="loose"');
+  }
+  $("diagram").innerHTML=svg("-5 -1.6 91.4 60.3","Carrier at 82 by 54 millimetres. Select a pin for its edge margin.",body,"group");
+  for(const g of $("diagram").querySelectorAll(".tap")){
+    g.onclick=e=>choose(closestPin(e,Number(g.dataset.pin)));
+    g.onkeydown=e=>{
+      if(["Enter"," "].includes(e.key)){
+        e.preventDefault();choose(Number(g.dataset.pin));
+        $("diagram").querySelector('[data-pin="'+selected+'"]').focus({preventScroll:true});
+      }
+    };
+  }
+}
+function detail(){
+  const p=result.pads[selected],ok=!p.error&&!result.fault;
+  label("pinID",p.id);
+  label("pinStatus",statusNames[p.status]);$("pinStatus").className=p.status;
+  label("progress",(selected+1)+" / "+result.pads.length);
+  let s=68/Math.max(p.d/2,ok?p.offset+cfg.tip/2:0,.5);
+  const ox=140,oy=84,u=ox+(ok?p.dx:0)*s,v=oy-(ok?p.dy:0)*s,r=s*p.d/2;
+  let image=circ(ox,oy,r,"var(--pale)","var(--blue)",1.55);
+  if(ok)image+=path("M20 84h240M140 7v154","var(--frame)",.85,'stroke-dasharray="5 4"');
+  if(ok){
+    image+=path("M"+ox+" "+oy+"L"+u+" "+v,color(p.status),1.3);
+    image+=circ(u,v,cfg.tip*s/2,"var(--panel)",color(p.status),2);
+    image+=circ(u,v,2.2,color(p.status),"none",0);
+    image+=path("M22 165h"+(s*.5)+"m0-3v6m-"+(s*.5)+"-6v6","var(--ink)",1.45);
+    image+=titleAt(22,157,"0.5 mm","","start");
+  }else image+=titleAt(140,89,"No reading");
+  $("closeup").innerHTML=svg("0 0 280 178","Target "+p.id+(ok?" and measured tip at X "+signed(p.dx)+", Y "+signed(p.dy)+" mm relative to the pad centre":". No measured position to report."),image);
+  label("edge",ok?signed(p.margin)+" mm":"—");
+  const reason={inside:"The tip clears the edge by more than the error budget.",overhang:"The tip crosses the pad edge by more than the error budget.",border:"The margin falls within the error budget. Check this contact by hand.",blocked:"Check registration before reading any contact.",unread:(p.error||"Mark unclear")+". Inspect the slip before repeating the impression."};
+  label("reason",reason[p.status]);
+  list($("values"),[["Pad / tip Ø",fmt(p.d)+" / "+fmt(cfg.tip)],["ΔX, ΔY",ok?signed(p.dx)+", "+signed(p.dy):"—"],["Centre offset",ok?fmt(p.offset)+" mm":"—"],["Error budget",result.fault?"—":"±"+fmt(result.budget)+" mm"]]);
+  label("announce",p.id+" "+statusNames[p.status]+". "+(ok?"Margin "+signed(p.margin)+" millimetres. ":"")+reason[p.status]);
+}
+
+function element(tag,text="",cls=""){
+  const e=document.createElement(tag);
+  if(cls)e.className=cls;
+  e.textContent=text;
+  return e;
+}
+function list(root,rows){
+  const dl=element("dl");
+  for(const [key,value] of rows)dl.append(element("dt",key),element("dd",value));
+  if(root.nodeName==='DL')root.replaceChildren(...Array.from(dl.childNodes));else root.replaceChildren(dl);
+}
+function notice(msg=""){
+  label("alert",msg);visible("alert",Boolean(msg));
+}
+const okPin=p=>!result.fault&&!p.error;
+const sampleNames={shift:"Shifted pin",flat:"Close fit",slip:"Paper slip",double:"Double mark",missing:"Missing mark",extra:"Extra mark"};
+let currentImage,decoding=0;
+function rowList(which=filter){
+  const rows=$("rows");
+  rows.replaceChildren();
+  for(const [i,p] of result.pads.entries()){
+    if(which!=="all"&&which!==p.status)continue;
+    const tr=element("tr","",i===selected?"selected":"");
+    const th=element("th"),btn=element("button",p.id);
+    th.scope="row";
+    btn.dataset.row=String(i);
+    btn.setAttribute("aria-label","Inspect "+p.id);
+    btn.setAttribute("aria-pressed",String(i===selected));
+    btn.onclick=()=>{
+      choose(i);
+      visible("targetsJump",true);
+      $("pinID").focus({preventScroll:true});
+      $("pinID").scrollIntoView({block:"start"});
+    };
+    th.append(btn);
+    tr.append(th,element("td",statusNames[p.status],p.status));
+    const v=okPin(p)?[signed(p.dx),signed(p.dy),fmt(p.offset),signed(p.margin)]:["—","—","—","—"];
+    for(const t of [v[3],v[2],fmt(p.ref[0]),fmt(p.ref[1]),fmt(p.d),v[0],v[1]])tr.append(element("td",t));
+    rows.append(tr);
+  }
+}
+on("returnList",()=>{
+  visible("targetsJump",false);
+  const row=$("rows").querySelector('[data-row="'+selected+'"]');
+  if(row){
+    row.focus({preventScroll:true});
+    row.scrollIntoView({block:"center",inline:"nearest"});
+  } else $("sheet").focus();
+});
+function controls(){
+  const f=$("filters");f.replaceChildren();
+  for(const [k,n] of Object.entries({all:result.pads.length,...result.counts})){
+    if(!n)continue;
+    const b=element("button",(k==="all"?"All":statusNames[k])+" "+n);
+    b.dataset.filter=k;
+    b.setAttribute("aria-pressed",String(k===filter));
+    b.onclick=()=>{
+      filter=k;
+      const index=result.pads.findIndex(p=>k==="all"||p.status===k);
+      choose(index);
+      f.querySelector('[data-filter="'+k+'"]').focus({preventScroll:true});
+    };
+    f.append(b);
+  }
+}
+function choose(i){
+  if(filter!=="all"&&result.pads[i].status!==filter)filter="all";
+  selected=i;
+  draw();detail();inspection();rowList();controls();
+  const ids=filtered();
+  const single=ids.length===1;
+  $("back").disabled=single;$("forward").disabled=single;
+  if(filter!=="all")label("progress",statusNames[filter]+" "+(ids.indexOf(selected)+1)+" / "+ids.length);
+}
+const filtered=()=>result.pads.map((p,i)=>filter==="all"||p.status===filter?i:-1).filter(i=>i>=0);
+function move(step){
+  const ids=filtered();
+  choose(ids[(ids.indexOf(selected)+step+ids.length)%ids.length]);
+}
+on("back",()=>move(-1));on("forward",()=>move(1));
+function checkSlip(){
+  const n=survey.spots.length, manual=survey.state==="manual";
+  const title=manual?"Inspect the slip by hand. Check for smears, shadows or tape.":
+    n===1?"Check the spot between targets.":n+" spots between targets. Check the slip.";
+  const where=survey.spots.map(p=>"X "+fmt(p.x,1)+", Y "+fmt(p.y,1)).join("  ·  ");
+  label("surveyNote",(manual||n)?title+(n?" "+where+" mm.":""):"");
+  visible("surveyNote",manual||n>0);
+}
+function calibration(){
+  checkSlip();
+  const bad=result.fault;
+  const controlsMissing=result.controls.some(p=>p.error);
+  const paperMissing=result.witnesses.some(p=>p.error);
+  label("fault",bad.replace(/^Check holes disagree by /,"Largest check-hole offset: "));visible("fault",Boolean(bad));
+  const a=element("strong",bad?"Registration failed":"Registration passed",bad?"stop":"");
+  const b=element("span",bad?"Readings withheld":"Error budget ±"+fmt(result.budget)+" mm");
+  $("register").replaceChildren(a,b);
+  const mm=v=>fmt(v,3)+" mm";
+  const drift=result.drift?result.drift.map(x=>signed(x)).join(", ")+" mm":"—";
+  const entries=[
+    ["Lowest corner density",fmt(result.density,1)+" px/mm"],
+    ["Check holes E–H",controlsMissing?"Unread":mm(result.check)],
+    ["Paper marks J, K",paperMissing?"Unread":mm(result.shift)],
+    ["Extra allowance",mm(cfg.allow)],
+    ["Median ΔX, ΔY",drift],
+    ["Between targets",({blocked:"Withheld",none:"No spot flagged",manual:"Check by hand",inspect:"Check "+survey.spots.length})[survey.state]]
+  ];
+  for(const p of [...result.controls,...result.witnesses])entries.push([p.id+" offset",p.error?"Unread":mm(p.offset)]);
+  list($("calStats"),entries);
+  label("equation",bad?"Fix the registration before judging the tips.":("Error budget: "+
+    [cfg.allow,result.check,result.shift,1.2/result.density].map(v=>fmt(v,3)).join(" + ")+" ≈ "+mm(result.budget)+"."));
+}
+function sample(id,settings=cfg){
+  const s=GaugeSamples.make(Spec,57,id==="extra"?"flat":id,settings.rows);
+  if(id==="extra"){
+    // A visible mark beyond all of the search windows in the default layout.
+    const [x,y]=s.map(49,33),{w,h,data}=s.photo;
+    for(let j=Math.floor(y)-6;j<=Math.floor(y)+6;j++)for(let i=Math.floor(x)-6;i<=Math.floor(x)+6;i++)
+      if(i>=0&&i<w&&j>=0&&j<h&&Math.hypot(i+.5-x,j+.5-y)<4.8)data[j*w+i]=32;
+  }
+  return {kind:id,photo:s.photo,clicks:s.clicks,outline:[[4,0],[82,0],[82,54],[0,54],[0,4]].map(([x,y])=>s.map(x,54-y))};
+}
+function update(r,settings=cfg){
+  const value=Imprint.read(Spec,r.photo,r.clicks,settings.rows,settings.tip,settings.allow);
+  const check=PaperSurvey.survey(r.photo,value);
+  let pick=-1;
+  for(const status of ["overhang","unread","border"]) {
+    pick=value.pads.findIndex(p=>p.status===status);
+    if(pick!==-1)break;
+  }
+  visible("targetsJump",false);
+  survey=check;
+  cfg=settings;
+  currentImage=r;source=r.kind;filter="all";result=value;
+  if(source==="photo")filePhoto=r;
+  $("example").value=source;
+  $("current").disabled=!filePhoto;
+  visible("forget",!!filePhoto);
+  label("type",source==="photo"?"Local photo":"Synthetic sample · "+sampleNames[source]);
+  rectified=null;guides=true;$("guides").checked=true;setPaper(survey.state==="manual"||survey.spots.length>0);
+  notice();calibration();choose(Math.max(pick,0));
+}
+function stopSetup(){
+  visible("setup",false);
+  $("setupButton").setAttribute("aria-expanded","false");
+  label("setupError","");
+}
+function stopAlignment(){
+  pending=null;manual=null;
+  visible("align",false);visible("bench",true);
+  $("example").disabled=false;$("setupButton").disabled=false;
+  $("load").disabled=false;
+  for(const id of ["photo","loupe"]){
+    const canvas=$(id);canvas.width=canvas.width;
+  }
+}
+$("example").addEventListener("change",e=>{
+  const name=e.target.value;
+  stopSetup();notice();
+  try{update(name==="photo"?filePhoto:sample(name))}
+  catch(err){e.target.value=source;notice(err.message);}
+});
+on("forget",()=>{
+  filePhoto=null;$("current").disabled=true;$("picture").value="";
+  stopSetup();
+  update(sample("shift"));
+});
+on("setupButton",()=>{
+  if(!$("setup").hidden){stopSetup();return;}
+  notice();
+  $("tip").value=cfg.tip;$("allow").value=cfg.allow;$("csvText").value=cfg.csv;
+  visible("setup",true);
+  $("setupButton").setAttribute("aria-expanded","true");
+  $("setupLabel").focus();
+});
+on("closeSetup",()=>{stopSetup();$("setupButton").focus()});
+on("reset",()=>{
+  $("tip").value=Spec.probe_dia;$("allow").value=Spec.allowance;$("csvText").value=initial;
+  label("setupError","");
+});
+on("csvImport",()=>{$("csvFile").value="";$("csvFile").click();});
+$("csvFile").addEventListener("change",async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    if(file.size>64000)throw Error("Use a list of up to 90 pins in 16,000 characters.");
+    const body=await file.text();
+    Imprint.parse(Spec,body);$("csvText").value=body;label("setupError","");
+  }catch(err){label("setupError",err.message);$("setupError").focus()}
+  finally{e.target.value=""}
+});
+on("apply",()=>{
+  try{
+    const csv=$("csvText").value,rows=Imprint.parse(Spec,csv);
+    const s={tip:$("tip").valueAsNumber,allow:$("allow").valueAsNumber,rows,csv};
+    const record=source==="photo"?filePhoto:sample(source,s);
+    update(record,s);
+    stopSetup();$("setupButton").focus();
+  }catch(err){label("setupError",err.message);$("setupError").focus()}
+});
+function exportCSV(){
+  const decimal=x=>Number.isFinite(x)?x.toFixed(5):"";
+  const rows=["input,id,result,x_mm,y_mm,pad_diameter_mm,tip_diameter_mm,allowance_mm,dx_mm,dy_mm,offset_mm,edge_margin_mm,budget_mm,paper_review,spot_xy_mm"];
+  for(const p of result.pads){
+    rows.push([source==="photo"?"local_photo":"synthetic_"+source,p.id,p.status,...p.ref,p.d,cfg.tip,cfg.allow,
+      ...(okPin(p)?[p.dx,p.dy,p.offset,p.margin].map(decimal):["","","",""]),result.fault?"":decimal(result.budget),
+      survey.state,survey.spots.map(t=>fmt(t.x,2)+":"+fmt(t.y,2)).join(";")].join(","));
+  }
+  return rows.join("\r\n")+"\r\n";
+}
+on("save",()=>{
+  const link=element("a"),url=URL.createObjectURL(new Blob([exportCSV()],{type:"text/csv;charset=utf-8"}));
+  link.href=url;link.download="imprint-"+(source==="photo"?"local":"sample-"+source)+".csv";
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),3000);
+});
+on("paper",()=>window.print());
+let wasOpen,printedPaper;
+window.addEventListener("beforeprint",()=>{
+  if(pending)return;
+  printedPaper=showPaper;
+  if(printedPaper){setPaper(false);draw()}
+  wasOpen=$("calibration").open;
+  rowList("all");$("calibration").open=true;
+});
+window.addEventListener("afterprint",()=>{
+  if(printedPaper){setPaper(true);draw();printedPaper=false}
+  if(wasOpen!==undefined){rowList();$("calibration").open=wasOpen;wasOpen=undefined}
+});
+
+let scanMode=false;
+function inspection(){
+  if(result.fault)scanMode=false;
+  $("inkView").disabled=!!result.fault;
+  $("fitView").setAttribute("aria-pressed",String(!scanMode));
+  $("inkView").setAttribute("aria-pressed",String(scanMode));
+  visible("closeup",!scanMode);visible("detailPhoto",scanMode);
+  const c=$("detailPhoto"),g=c.getContext("2d");
+  g.clearRect(0,0,c.width,c.height);
+  if(!scanMode)return;
+  const pin=result.pads[selected],photo=currentImage.photo;
+  const {w,h,data}=photo;
+  const r=g.createImageData(c.width,c.height),px=64;
+  // Rectify a small crop only for viewing. The dot reader uses the original pixels.
+  for(let j=0;j<c.height;j++)for(let i=0;i<c.width;i++){
+    const x=pin.ref[0]+(i+.5-c.width*.5)/px;
+    const y=pin.ref[1]-(j+.5-c.height*.5)/px;
+    const [u,v]=Imprint.project(result.fwd,[x,y]).map(Math.floor);
+    const z=u>=0&&u<w&&v>=0&&v<h?data[v*w+u]:236,k=4*(j*c.width+i);
+    r.data[k]=r.data[k+1]=r.data[k+2]=z;r.data[k+3]=255;
+  }
+  g.putImageData(r,0,0);
+  g.setLineDash([9,7]);
+  g.beginPath();g.arc(c.width/2,c.height/2,px*pin.d/2,0,Math.PI*2);
+  g.lineWidth=5;g.strokeStyle="#fafafa";g.stroke();g.lineWidth=3;g.strokeStyle="#123377";g.stroke();
+  g.setLineDash([]);
+  g.fillStyle="#182d3d";g.fillRect(10,298,146,50);
+  g.fillStyle="white";g.font="23px sans-serif";g.fillText("1 mm",20,330);g.fillRect(84,320,px,4);
+  c.setAttribute("aria-label","Rectified crop at "+pin.id+". The dashed circle marks the pad edge.");
+}
+on("inkView",()=>{scanMode=true;inspection()});
+on("fitView",()=>{scanMode=false;inspection()});
+
+function photoPreview(photo) {
+  const scale=Math.min(1,1960/photo.w,1600/photo.h);
+  const c=document.createElement("canvas");
+  c.width=Math.max(1,Math.round(photo.w*scale));
+  c.height=Math.max(1,Math.round(photo.h*scale));
+  const ctx=c.getContext("2d"),pix=ctx.createImageData(c.width,c.height);
+  for(let y=0;y<c.height;y++) {
+    const row=photo.w*Math.floor((y+.5)*photo.h/c.height);
+    for(let x=0;x<c.width;x++){
+      const i=4*(y*c.width+x),col=Math.floor((x+.5)*photo.w/c.width);
+      pix.data[i]=pix.data[i+1]=pix.data[i+2]=photo.data[row+col];
+      pix.data[i+3]=255;
+    }
+  }
+  ctx.putImageData(pix,0,0);
+  return c;
+}
+function sight(ctx,x,y,ratio){
+  const w=ctx.canvas.width,h=ctx.canvas.height,gap=5*ratio;
+  ctx.beginPath();
+  ctx.moveTo(0,y);ctx.lineTo(x-gap,y);ctx.moveTo(x+gap,y);ctx.lineTo(w,y);
+  ctx.moveTo(x,0);ctx.lineTo(x,y-gap);ctx.moveTo(x,y+gap);ctx.lineTo(x,h);
+  ctx.strokeStyle="#fff";ctx.lineWidth=2.8*ratio;ctx.stroke();
+  ctx.strokeStyle="#123a77";ctx.lineWidth=1.1*ratio;ctx.stroke();
+  ctx.fillStyle="#c03600";ctx.fillRect(x-ratio,y-ratio,2*ratio,2*ratio);
+}
+function paintFocus(){
+  if(!manual)return;
+  const {w,h,data}=pending.photo;
+  const {pointer:[x,y],clicks,base}=manual;
+  const c=$("photo"),ctx=c.getContext("2d"),s=c.width/w,t=c.height/h;
+  ctx.drawImage(base,0,0);
+  const unit=Math.max(1,c.width/890);
+  if(pending.outline){
+    ctx.beginPath();ctx.strokeStyle="#444";ctx.lineWidth=1.5*unit;
+    for(const [i,[px,py]] of pending.outline.entries()){
+      if(i===0)ctx.moveTo(px*s,py*t);else ctx.lineTo(px*s,py*t);
+    }
+    ctx.closePath();ctx.stroke();
+  }
+  for(const [i,[u,v]] of clicks.entries()){
+    const cx=u*s,cy=v*t,r=12*unit;
+    ctx.strokeStyle="#fff";ctx.lineWidth=unit*5;
+    ctx.beginPath();ctx.arc(cx,cy,r,0,2*Math.PI);ctx.stroke();
+    ctx.strokeStyle="#075572";ctx.lineWidth=unit*2.5;ctx.stroke();
+    const by=cy+(cy>3.6*r?-2.28:2.28)*r;
+    ctx.fillStyle="#12355c";ctx.fillRect(cx-r,by-r,2*r,2*r);
+    ctx.font="bold "+Math.round(r*1.42)+"px sans-serif";
+    ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillStyle="#fff";
+    ctx.fillText("ABCD"[i],cx,by);
+  }
+  if(clicks.length<4)sight(ctx,x*s,y*t,unit);
+  const l=$("loupe"),g=l.getContext("2d"),n=l.width,half=n/2;
+  const pix=g.createImageData(n,n),factor=Math.min(5,Math.max(1,4600/w));
+  for(let b=0;b<n;b++){
+    const j=Math.floor(y+(b-half)/factor);
+    for(let a=0;a<n;a++){
+      const i=Math.floor(x+(a-half)/factor),k=4*(b*n+a);
+      const value=i>=0&&i<w&&j>=0&&j<h?data[j*w+i]:232;
+      pix.data[k]=pix.data[k+1]=pix.data[k+2]=value;pix.data[k+3]=255;
+    }
+  }
+  g.putImageData(pix,0,0);sight(g,half,half,1.32);
+}
+function nextPoint(){
+  const n=manual.clicks.length;
+  label("phase",n===4?"Four holes marked. Read the marks or undo a point.":"Next: "+"ABCD"[n]+" · "+
+     ["clipped corner","upper right","lower right","lower left"][n]+" ("+(n+1)+"/4)");
+  label("photoError","");
+  $("undo").disabled=n===0;$("again").disabled=n===0;$("measure").disabled=n!==4;
+  paintFocus();
+}
+function startAlignment(image){
+  const {photo}=image;
+  const base=photoPreview(photo);
+  pending=image;
+  manual={base,pointer:[photo.w*.10,photo.h*.12],clicks:[]};
+  const c=$("photo");c.width=base.width;c.height=base.height;
+  stopSetup();notice();
+  visible("align",true);visible("bench",false);
+  $("load").disabled=true;$("example").disabled=true;$("setupButton").disabled=true;
+  label("alignLabel",image.kind==="photo"?"Locate the four large holes":"Practice on a synthetic impression");
+  nextPoint();$("alignLabel").focus();
+}
+function aim(x,y){
+  const {w,h}=pending.photo;
+  manual.pointer=[Math.max(0,Math.min(x,w-1)),Math.max(0,Math.min(y,h-1))];
+}
+function mark(){
+  if(!manual||manual.clicks.length===4)return;
+  const last=manual.pointer;
+  manual.clicks.push(last.slice());
+  const {w,h}=pending.photo;
+  const next=[[.90,.12],[.90,.88],[.10,.88]][manual.clicks.length-1];
+  if(next)aim(next[0]*w,next[1]*h);
+  nextPoint();
+}
+let pendingFrame=0;
+function pointFromEvent(e){
+  const r=$("photo").getBoundingClientRect();
+  aim((e.clientX-r.left)*pending.photo.w/r.width,(e.clientY-r.top)*pending.photo.h/r.height);
+}
+$("photo").addEventListener("pointermove",e=>{
+  if(!manual||manual.clicks.length===4||e.pointerType==="touch")return;
+  pointFromEvent(e);
+  if(!pendingFrame)pendingFrame=requestAnimationFrame(()=>{pendingFrame=0;paintFocus()});
+});
+on("photo",e=>{
+  if(!manual||manual.clicks.length===4)return;
+  pointFromEvent(e);mark();
+});
+$("photo").addEventListener("keydown",e=>{
+  if(!manual)return;
+  if(e.key==="Enter"||e.key===" "){
+    e.preventDefault();if(!e.repeat)mark();return;
+  }
+  const delta={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+  if(!delta||manual.clicks.length===4)return;
+  e.preventDefault();
+  const step=e.shiftKey?Math.max(8,Math.round(pending.photo.w/80)):1;
+  aim(manual.pointer[0]+step*delta[0],manual.pointer[1]+step*delta[1]);
+  paintFocus();
+});
+on("undo",()=>{
+  if(!manual?.clicks.length)return;
+  manual.pointer=manual.clicks.pop();nextPoint();$("photo").focus({preventScroll:true});
+});
+on("again",()=>{
+  manual.clicks=[];aim(.1*pending.photo.w,.12*pending.photo.h);nextPoint();$("photo").focus({preventScroll:true});
+});
+on("cancel",()=>{stopAlignment();$("load").focus()});
+on("realign",()=>startAlignment(currentImage));
+on("measure",()=>{
+  if(manual?.clicks.length!==4)return;
+  try{
+    const report={...pending,clicks:manual.clicks.map(p=>p.slice())};
+    update(report);stopAlignment();
+    if(result.fault){$("fault").tabIndex=-1;$("fault").focus()}
+    else $("realign").focus();
+  }catch(err){label("photoError",err.message);$("photoError").focus()}
+});
+document.addEventListener("keydown",e=>{
+  if(e.key!=="Escape")return;
+  if(manual)$("cancel").click();
+  else if(!$("setup").hidden)$("closeSetup").click();
+});
+async function decodeImage(file) {
+  if(!["image/png","image/jpeg","image/webp"].includes(file.type))throw Error("Choose a JPEG, PNG or WebP photo.");
+  if(file.size>64000000)throw Error("Use a photo no larger than 64 MB.");
+  const bitmap=await createImageBitmap(file,{imageOrientation:"from-image"});
+  const c=document.createElement("canvas");
+  try {
+    const {width:w,height:h}=bitmap;
+    if(w*h>24000000||Math.min(w,h)<64||Math.max(w,h)>16384)throw Error("Use a photo up to 24 megapixels with each side between 64 and 16,384 pixels.");
+    c.width=w;c.height=h;
+    const ctx=c.getContext("2d",{willReadFrequently:true});
+    ctx.fillStyle="white";ctx.fillRect(0,0,w,h);ctx.drawImage(bitmap,0,0);
+    return Imprint.grayscale(w,h,ctx.getImageData(0,0,w,h).data);
+  } finally{bitmap.close();c.width=0;c.height=0;}
+}
+on("load",()=>{$("picture").value="";$("picture").click()});
+$("picture").addEventListener("change",async e=>{
+  const file=e.target.files[0];if(!file)return;
+  e.target.value="";
+  const attempt=++decoding;
+  label("progressNotice","Reading photo…");$("load").setAttribute("aria-busy","true");
+  for(const k of ["load","example","setupButton","realign","forget","apply"])$(k).disabled=true;
+  notice();
+  try{
+    const photo=await decodeImage(file);
+    if(attempt===decoding)startAlignment({kind:"photo",photo});
+  }catch(err){notice(err instanceof DOMException?"Could not open this photo. Use a JPEG, PNG or WebP image.":err.message)}
+  finally{
+    label("progressNotice","");$("load").removeAttribute("aria-busy");
+    for(const k of ["load","example","setupButton","realign","forget","apply"])$(k).disabled=!!pending&&["load","example","setupButton"].includes(k);
+  }
+});
+update(sample("shift"));
+
+</script>
+</body>
+</html>

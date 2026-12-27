@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131c27">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Probe Imprint 82 · Assembly</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf9f5;--surface:white;--ink:#152839;--soft:#445667;--rule:#bdc9d1;--accent:#193f9e;--hint:#e8efff;--focus:#ad310d;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:1rem/1.48 system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
+header{background:var(--surface);border-bottom:1px solid var(--rule)}
+header>div,main{width:min(100%,82rem);padding-inline:max(1.2rem,env(safe-area-inset-left)) max(1.2rem,env(safe-area-inset-right));margin-inline:auto}
+header>div,.brand,nav,.bar,.tools,.member,.board{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header>div,.bar,.board{justify-content:space-between}
+header>div{min-height:4.8rem;padding-block:.55rem}
+.brand{font-weight:740;letter-spacing:-.05em;font-size:1.25rem}
+.brand b,.brand svg{color:var(--accent)}
+main{padding-top:1.35rem;padding-bottom:max(2rem,env(safe-area-inset-bottom))}
+h1,h2,p,figure{margin:0}
+h1,h2{font-size:clamp(1.6rem,3.6vw,2.8rem);font-weight:740;line-height:1.14;letter-spacing:-.052em}
+h2{font-size:1.5rem;letter-spacing:-.033em;line-height:1.22}
+.index{color:var(--accent);text-transform:uppercase;font:650 .84rem/1.6 var(--mono);letter-spacing:.04em}
+button,a,input{min-height:46px;min-width:46px;touch-action:manipulation}
+button,a{padding:.55rem .87rem;border:1px solid var(--rule);border-radius:4px;font:590 1rem/1.4 system-ui,sans-serif;cursor:pointer;color:var(--ink);background:var(--surface)}
+a{display:inline-flex;align-items:center;text-decoration:none;color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+nav{gap:.42rem}
+button[aria-pressed=true]{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.plan{display:grid;align-items:start;grid-template-columns:minmax(0,1.95fr) minmax(19.75rem,1fr);gap:clamp(1rem,2.6vw,2.35rem);margin:1.4rem 0 1.1rem}
+.plinth{position:relative;background:#edf1f2;border:1px solid var(--rule)}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1.44;touch-action:pan-y pinch-zoom;cursor:grab}
+canvas:active{cursor:grabbing}
+#stats{position:absolute;left:.8rem;top:.65rem;color:#29445a;font:600 .82rem/1.3 var(--mono);pointer-events:none}
+#scale{position:absolute;right:.8rem;bottom:.6rem;text-align:center;color:#29445a;font:550 .82rem/1.5 var(--mono);border:solid #29445a;border-width:0 1px 2px;pointer-events:none;white-space:nowrap}
+figcaption,#note,.member small,.call{color:var(--soft);font-size:.94rem}
+figcaption{margin:.7rem 0 1rem}
+.shelf{padding-top:.4rem}
+.bar{margin:0 0 .75rem}
+.bar .index{font-size:.85rem}
+#step{margin:.55rem 0 .7rem}
+#hint{min-height:5.9rem;max-width:43ch}
+#desc{font-size:.97rem;margin:1.18rem 0;padding:.8rem .95rem;border-left:3px solid var(--accent);background:var(--hint)}
+#stageItems{border-top:1px solid var(--rule);margin-top:.6rem}
+.member{display:grid;grid-template-columns:.95rem minmax(0,1fr) auto;gap:.1rem .7rem;text-align:left;padding:.64rem .37rem;border:none;border-bottom:1px solid var(--rule);border-radius:0;width:100%;background:transparent}
+.member b{font-weight:620}
+.member i{display:inline-block;height:.94rem;width:.94rem;border:1px solid #536477;border-radius:2px}
+.member span{font-family:var(--mono);font-weight:500;font-size:.9rem;text-align:right}
+.member small{grid-column:2 / 4;font-weight:430}
+.member[aria-pressed=true] small{color:inherit}
+#all{color:var(--accent);border:none;padding:0;min-height:44px;background:transparent;text-decoration:underline;text-underline-offset:.18rem}
+#all:disabled{color:var(--soft);cursor:default;text-decoration:none}
+.sliders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;border-block:1px solid var(--rule);margin:1rem 0 .65rem;padding-top:.85rem}
+.sliders label>span{display:flex;gap:.3rem;justify-content:space-between;align-items:baseline;font-weight:600}
+output{font:.9rem var(--mono)}
+input{display:block;padding:0;margin:.1rem 0;width:100%;accent-color:var(--accent);cursor:pointer}
+.tools{gap:.52rem}
+.tools button{font-size:.94rem}
+#note{margin-top:1rem;border-top:1px solid var(--rule);padding-top:1rem;max-width:74ch}
+@media (hover:hover){button:not([disabled]):not([aria-pressed=true]):hover,a:hover{background:var(--hint);border-color:var(--accent)}}
+@media(prefers-color-scheme:dark){:root{--paper:#111b26;--surface:#1b2937;--ink:#f1f5fa;--soft:#bbcce0;--rule:#667f94;--accent:#abc5ff;--hint:#283d59;--focus:#ffae83}}
+@media(max-width:56rem){.plan{grid-template-columns:minmax(0,1fr)}#hint{max-width:64ch;min-height:0}.brand{font-size:1.12rem}.shelf{padding-top:0}.member small{font-size:.93rem}}
+@media(max-width:39rem){header>div,main{padding-inline:max(.93rem,env(safe-area-inset-left)) max(.93rem,env(safe-area-inset-right))}header>div{min-height:4rem}nav{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}nav button,.tools button,a{padding-inline:.5rem;font-size:.92rem}.plan{margin-top:1rem}.tools{gap:.42rem}.sliders{grid-template-columns:minmax(0,1fr);gap:0;padding:.33rem 0}.sliders label{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}#stats,#scale{font-size:.72rem}canvas{aspect-ratio:1.06}.tools button{flex:auto}.member span{font-size:.82rem}}
+@media(max-width:24rem){.tools button{font-size:.88rem}.brand{gap:.3rem}.brand svg{display:none}.sliders label{grid-template-columns:auto;gap:.05rem}}
+@media(forced-colors:active){button[aria-pressed=true]{outline:3px double ButtonText;outline-offset:-5px}.member i{forced-color-adjust:none}}
+#guides[aria-pressed=true]{color:var(--accent);background:var(--hint);box-shadow:inset 0 0 0 1px currentColor}
+#guides:disabled,input:disabled{cursor:default;opacity:.65}
+.resources{margin-top:1.25rem}
+@media print{@page{margin:15mm}.tools,.sliders,nav,header,#all,figcaption,.shelf .call{display:none}h1:before{content:"Probe Imprint 82    /    ";color:var(--soft)}h1{font-size:18pt}.plan{gap:4%}.index{font-size:9pt}.plan{display:grid;grid-template-columns:55% 42%;gap:3%}*{print-color-adjust:exact}body{font-size:10pt}#note{max-width:none}main{padding:0}.member,.member span,.member small,.call{font-size:9pt}}
+</style>
+</head><body>
+<header><div>
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="18" r="12"/><circle cx="23" cy="15" r="3" fill="currentColor"/><path d="M18 0v11m0 14v11M0 18h11m14 0h11"/></svg><span>Probe Imprint <b>82</b></span></div>
+<a href="reader.html">Open reader</a></div></header>
+<main>
+<div class="board"><h1>Assembly</h1>
+<nav aria-label="Work stage">
+<button id="mark" aria-pressed="true">1. Mark</button><button id="press" aria-pressed="false">2. Press</button><button id="photo" aria-pressed="false">3. Photo</button>
+</nav></div>
+<noscript>Turn on JavaScript to rotate the parts, or open drawings.pdf.</noscript>
+<div class="plan">
+<div>
+<figure>
+<div class="plinth">
+<canvas id="view" width="864" height="600" role="img" aria-label="Exploded view of the paper gauge"></canvas>
+<span id="stats"></span><span id="scale">10 mm</span>
+</div>
+<figcaption>Drag sideways to turn the assembly. Choose Top view to check the hole pattern.</figcaption>
+</figure>
+<div class="tools">
+<button id="close">Seat parts</button>
+<button id="explode">Separate</button>
+<button id="plan">Top view</button>
+<button id="guides" aria-pressed="true">Labels</button>
+<button id="home">Reset view</button>
+</div>
+<div class="sliders">
+<label><span>Gap <output id="zText" for="z"></output></span><input id="z" type="range" min="0" max="24" value="17"></label>
+<label><span>Turn <output id="turnText" for="turn"></output></span><input id="turn" type="range" min="-180" max="180" value="24"></label>
+<label><span>Tilt <output id="tiltText" for="tilt"></output></span><input id="tilt" type="range" min="4" max="90" value="27"></label>
+</div>
+<div class="call">Seat the parts to see the nominal stack. Labels appear at tilts of 13° or more when the marks are visible.</div>
+</div>
+<section class="shelf" aria-label="Assembly notes">
+<div aria-live="polite" aria-atomic="true">
+<div class="index" id="location"></div>
+<h2 id="step"></h2>
+<p id="hint"></p>
+</div>
+<p id="desc"></p>
+<div class="bar"><span class="index">Parts · mm</span><button id="all" disabled>Show all parts</button></div>
+<div class="call">Choose a part to view it on its own.</div>
+<div id="stageItems"></div>
+</section>
+</div>
+<p id="note">This view uses the five STL files in the kit. The dowels and pencil marks are schematic. The photo stage shows an example impression. Tape and the test fixture are omitted. Check the physical fit, clearances and probe travel before using a gauge. OpenAI Codex helped with the design, code, tests, drawings and text.</p>
+<div class="tools resources"><a href="drawings.pdf">Drawings (PDF)</a><a href="camera-card.pdf">Camera card (PDF)</a><a href="sample.csv" download>Sample targets (CSV)</a></div>
+</main>
+<script>
+"use strict";
+const assembled=__SCENE__;
+__ORBIT__
+</script>
+</body></html>

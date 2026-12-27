@@ -1,0 +1,13 @@
+input,id,result,x_mm,y_mm,pad_diameter_mm,tip_diameter_mm,allowance_mm,dx_mm,dy_mm,offset_mm,edge_margin_mm,budget_mm,paper_review,spot_xy_mm
+synthetic_shift,P01,inside,21,36,2.4,0.4,0.2,0.13329,-0.13996,0.19327,0.80673,0.35189,none,
+synthetic_shift,P02,inside,29,36,2,0.4,0.2,0.10242,-0.10231,0.14477,0.65523,0.35189,none,
+synthetic_shift,P03,overhang,37,36,2,0.4,0.2,1.41563,0.14576,1.42312,-0.62312,0.35189,none,
+synthetic_shift,P04,inside,54,36,2.8,0.4,0.2,0.17335,-0.06471,0.18504,1.01496,0.35189,none,
+synthetic_shift,P05,inside,61,32,2.2,0.4,0.2,0.05101,-0.05403,0.07431,0.82569,0.35189,none,
+synthetic_shift,P06,inside,23,25,1.8,0.4,0.2,0.07508,-0.01591,0.07675,0.62325,0.35189,none,
+synthetic_shift,P07,border,33,27,2.4,0.4,0.2,0.76033,0.35925,0.84093,0.15907,0.35189,none,
+synthetic_shift,P08,inside,45,27,1.8,0.4,0.2,0.14644,-0.13678,0.20038,0.49962,0.35189,none,
+synthetic_shift,P09,inside,54,24,2,0.4,0.2,0.14689,-0.03244,0.15043,0.64957,0.35189,none,
+synthetic_shift,P10,inside,27,18,2.4,0.4,0.2,0.13080,-0.14394,0.19449,0.80551,0.35189,none,
+synthetic_shift,P11,inside,39,18,2,0.4,0.2,0.19854,-0.01777,0.19933,0.60067,0.35189,none,
+synthetic_shift,P12,inside,59,18,2,0.4,0.2,0.10787,-0.08092,0.13485,0.66515,0.35189,none,

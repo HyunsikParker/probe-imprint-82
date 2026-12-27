@@ -1,0 +1,2274 @@
+[
+  {
+    "seed": 759207758,
+    "kind": "clean",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1254115791,
+    "kind": "shadow",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1012664975,
+    "kind": "one",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.022778930347174882
+    ]
+  },
+  {
+    "seed": 471605255,
+    "kind": "two",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.02679284139478988,
+      0.018485829082234843
+    ]
+  },
+  {
+    "seed": 467509189,
+    "kind": "slip",
+    "stage": "first",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 749674556,
+    "kind": "smear",
+    "stage": "first",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1551112141,
+    "kind": "clean",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 263249350,
+    "kind": "shadow",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 356470328,
+    "kind": "one",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.02218086141739377
+    ]
+  },
+  {
+    "seed": 1676183567,
+    "kind": "two",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.006995434328054428,
+      0.006985685820000994
+    ]
+  },
+  {
+    "seed": 792127939,
+    "kind": "slip",
+    "stage": "first",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 864311920,
+    "kind": "smear",
+    "stage": "first",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 576113644,
+    "kind": "clean",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 504703969,
+    "kind": "shadow",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1451130168,
+    "kind": "one",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.006435058246999639
+    ]
+  },
+  {
+    "seed": 595281878,
+    "kind": "two",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.005708573383708709,
+      0.03192096043238474
+    ]
+  },
+  {
+    "seed": 996242923,
+    "kind": "slip",
+    "stage": "first",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 562742997,
+    "kind": "smear",
+    "stage": "first",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1401914108,
+    "kind": "clean",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1584701274,
+    "kind": "shadow",
+    "stage": "first",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2130583394,
+    "kind": "one",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.008907732092217442
+    ]
+  },
+  {
+    "seed": 478675949,
+    "kind": "two",
+    "stage": "first",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.0052018993605757605,
+      0.019122024415582826
+    ]
+  },
+  {
+    "seed": 36396044,
+    "kind": "slip",
+    "stage": "first",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1559753687,
+    "kind": "smear",
+    "stage": "first",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1660887396,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1594777355,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 161037864,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.00739063482968394
+    ]
+  },
+  {
+    "seed": 1708620176,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.01083350810730816,
+      0.02112576279793129
+    ]
+  },
+  {
+    "seed": 1457017925,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1456444303,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 871784351,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2013550021,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 637516097,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.015385979280492498
+    ]
+  },
+  {
+    "seed": 135820449,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.034638355887108625,
+      0.011332455543881013
+    ]
+  },
+  {
+    "seed": 1460800386,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1521373839,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 267854696,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 416047767,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 127235434,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.01719104930662978
+    ]
+  },
+  {
+    "seed": 237297643,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.006694812103800641,
+      0.0030058499072996123
+    ]
+  },
+  {
+    "seed": 780170924,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 716117047,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1289480921,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 19862728,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 357398165,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.02156953162552315
+    ]
+  },
+  {
+    "seed": 1212383512,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.0010659263797195115,
+      0.017576072260564096
+    ]
+  },
+  {
+    "seed": 886725918,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 284558202,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1134738746,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 353516976,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 104491075,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.018663709940975014
+    ]
+  },
+  {
+    "seed": 762271307,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.027882890737419046,
+      0.018740533386792036
+    ]
+  },
+  {
+    "seed": 859456571,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 230984547,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 161928000,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 706731557,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1794489776,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.01061674511838911
+    ]
+  },
+  {
+    "seed": 1956445300,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.00540651029159257,
+      0.014683452291628684
+    ]
+  },
+  {
+    "seed": 183110149,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1053607014,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1848482980,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1798332575,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 37284098,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.021361652284818775
+    ]
+  },
+  {
+    "seed": 2081318704,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.005334665683066198,
+      0.016033580631092007
+    ]
+  },
+  {
+    "seed": 743459484,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 96394749,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 505773363,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 30808607,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 271495648,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.03433334930139743
+    ]
+  },
+  {
+    "seed": 72777595,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.011714854211602297,
+      0.011071223894678225
+    ]
+  },
+  {
+    "seed": 1015062154,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1170581552,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1767298437,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1334495184,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2040067689,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.0261610501314556
+    ]
+  },
+  {
+    "seed": 235578190,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.02969362705310672,
+      0.02171465103693794
+    ]
+  },
+  {
+    "seed": 377299451,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1972779138,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1660005447,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 956104061,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1318807672,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.03514367732373082
+    ]
+  },
+  {
+    "seed": 1387459395,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.019909080920898853,
+      0.008307300767913594
+    ]
+  },
+  {
+    "seed": 386294998,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 674151169,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 383521390,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 113893341,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 460720508,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.016528140766500703
+    ]
+  },
+  {
+    "seed": 312111103,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.007791707572274628,
+      0.004127343298760693
+    ]
+  },
+  {
+    "seed": 1338324779,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1286371330,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 912040166,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1781775025,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 813578714,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.016920848798180788
+    ]
+  },
+  {
+    "seed": 523488242,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.019738084627468636,
+      0.015217427290429682
+    ]
+  },
+  {
+    "seed": 801461146,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 867438321,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2027463405,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2077166998,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1418174192,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.024376702969485166
+    ]
+  },
+  {
+    "seed": 1269426961,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.015845034638074157,
+      0.005676826126789391
+    ]
+  },
+  {
+    "seed": 793004297,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1787186914,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1334356429,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 202326700,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1870095075,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.01912712992422519
+    ]
+  },
+  {
+    "seed": 1640538707,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.008739514961900209,
+      0.016847460346142967
+    ]
+  },
+  {
+    "seed": 1162575371,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2070976213,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1535687305,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1466066005,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1719134670,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.02026455431454121
+    ]
+  },
+  {
+    "seed": 1920671373,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.009211291703482694,
+      0.003948226368846356
+    ]
+  },
+  {
+    "seed": 605239876,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 679236686,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2081112520,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 310830694,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 119761015,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.015071019186875808
+    ]
+  },
+  {
+    "seed": 799129742,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.024516128197493384,
+      0.013726111498637105
+    ]
+  },
+  {
+    "seed": 1643467634,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 997420255,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 189863920,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 474027930,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1745131272,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.01760499939667093
+    ]
+  },
+  {
+    "seed": 651047312,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.02087558458169534,
+      0.008256763699511007
+    ]
+  },
+  {
+    "seed": 2135293377,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1602386954,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 285037049,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1653673803,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 753337553,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.023460555351538244
+    ]
+  },
+  {
+    "seed": 1125730627,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.01191066740847802,
+      0.01368632714541171
+    ]
+  },
+  {
+    "seed": 745370837,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1556833803,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 836176744,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1203115996,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 743468786,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.014367429870142563
+    ]
+  },
+  {
+    "seed": 397792386,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.010388981624661576,
+      0.026705816514132827
+    ]
+  },
+  {
+    "seed": 162976005,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 560656535,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 279661718,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1579610077,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 83423858,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.023548951063596342
+    ]
+  },
+  {
+    "seed": 1281718796,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.024996366181499762,
+      0.01145209785004907
+    ]
+  },
+  {
+    "seed": 120143030,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 930852851,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1846896578,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 535479619,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 791014142,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.0022419791751993544
+    ]
+  },
+  {
+    "seed": 1522812779,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.015256545110263618,
+      0.0028675228367791208
+    ]
+  },
+  {
+    "seed": 344726624,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1998330603,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 2074407947,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1096352625,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1143632036,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.020112676244533532
+    ]
+  },
+  {
+    "seed": 1300718007,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.0033629816117424047,
+      0.003174558033181409
+    ]
+  },
+  {
+    "seed": 371007653,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1931193438,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1474000428,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 458207835,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1298643032,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.006532898204170177
+    ]
+  },
+  {
+    "seed": 2001706260,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.015556992554935287,
+      0.01802875809238217
+    ]
+  },
+  {
+    "seed": 403994939,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1891391812,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 162217986,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1423035041,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1555328098,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.011485344468437382
+    ]
+  },
+  {
+    "seed": 1975273130,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.0027930734081139173,
+      0.005795134237994211
+    ]
+  },
+  {
+    "seed": 1370600615,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 34458977,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1335752308,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1488070854,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 678440947,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.022392625932714856
+    ]
+  },
+  {
+    "seed": 1618145254,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.012153349552425962,
+      0.034055165193728094
+    ]
+  },
+  {
+    "seed": 1879587078,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 317609536,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1559613618,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 990058430,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1724919465,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.014869732574105921
+    ]
+  },
+  {
+    "seed": 37099067,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.0133593112147844,
+      0.02572337776554382
+    ]
+  },
+  {
+    "seed": 1591315968,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 212266009,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1972102467,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 770063979,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 790160999,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.020297684413737114
+    ]
+  },
+  {
+    "seed": 1227496920,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.024015744405139355,
+      0.03308124581684767
+    ]
+  },
+  {
+    "seed": 1478193016,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 149092554,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 680858898,
+    "kind": "clean",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1276184348,
+    "kind": "shadow",
+    "stage": "second",
+    "wanted": "none",
+    "actual": "none",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1915754745,
+    "kind": "one",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 1,
+    "distances": [
+      0.022381603922568844
+    ]
+  },
+  {
+    "seed": 1402762346,
+    "kind": "two",
+    "stage": "second",
+    "wanted": "inspect",
+    "actual": "inspect",
+    "original": true,
+    "match": true,
+    "spots": 2,
+    "distances": [
+      0.015520869551622485,
+      0.0023396906593721144
+    ]
+  },
+  {
+    "seed": 2091006929,
+    "kind": "slip",
+    "stage": "second",
+    "wanted": "blocked",
+    "actual": "blocked",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  },
+  {
+    "seed": 1080497177,
+    "kind": "smear",
+    "stage": "second",
+    "wanted": "manual",
+    "actual": "manual",
+    "original": true,
+    "match": true,
+    "spots": 0,
+    "distances": []
+  }
+]

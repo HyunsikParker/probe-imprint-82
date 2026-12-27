@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131c27">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Probe Imprint 82 · Contact reader</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to contact map</a>
+<header><div class="wrap row head">
+<div class="title"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="18" r="12"/><circle cx="23" cy="15" r="3" fill="currentColor"/><path d="M18 0v11m0 14v11M0 18h11m14 0h11"/></svg>Probe Imprint <span>82</span></div>
+<div class="group actions">
+<label for="example" class="sr">Choose sample or photo</label>
+<select id="example" name="view" autocomplete="off"><option value="shift">Sample: shifted pin</option><option value="flat">Sample: close fit</option><option value="slip">Sample: paper slip</option><option value="missing">Sample: missing mark</option><option value="double">Sample: double mark</option><option value="extra">Sample: extra mark</option><option id="current" value="photo" disabled>Current photo</option></select>
+<input id="picture" name="gauge_photo" autocomplete="off" aria-label="Impression photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+<button id="load" class="primary"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M2 6h4l2-3h4l2 3h4v11H2z"/><circle cx="10" cy="11" r="3.2"/></svg>Open photo</button>
+<button id="setupButton" aria-controls="setup" aria-expanded="false">Setup</button>
+</div>
+</div></header>
+<main class="wrap" id="work">
+<noscript>Turn on JavaScript to read marks in this file. The reader works offline.</noscript>
+<div id="progressNotice" class="sr" role="status"></div><div id="alert" role="alert" hidden></div>
+<section id="setup" hidden aria-labelledby="setupLabel">
+<div class="row"><h2 id="setupLabel" tabindex="-1">Targets and tolerances</h2><button id="closeSetup">Close</button></div>
+<div class="two">
+<div>
+<p>Use a de-energized fixture. Position the clipped corner at the upper left. The origin is the lower left, with X to the right and Y up. All dimensions are in millimetres.</p>
+<div class="group fields">
+<label for="tip">Tip diameter<input id="tip" name="tip_mm" autocomplete="off" type="number" min="0.15" max="1.2" step="any" inputmode="decimal" required></label>
+<label for="allow">Extra allowance<input id="allow" name="allowance_mm" autocomplete="off" type="number" min="0" max="2" step="any" inputmode="decimal" required></label>
+</div>
+<p class="sub">Use the diameter of the contact footprint. Include any unmeasured play, height error and film spread in the allowance. The starting values are examples.</p>
+</div>
+<div>
+<label for="csvText">Target list</label>
+<textarea spellcheck="false" autocomplete="off" autocapitalize="off" maxlength="16000" id="csvText" name="targets" rows="6"></textarea>
+<div class="group"><input type="file" accept=".csv,text/csv" id="csvFile" name="pin_list" autocomplete="off" aria-label="CSV target list" hidden><button id="csvImport">Load CSV</button><button id="reset">Restore sample</button><button id="apply" class="primary">Apply setup</button></div>
+<p id="setupError" tabindex="-1" role="alert"></p>
+</div>
+</div>
+</section>
+<section id="align" hidden aria-labelledby="alignLabel">
+<div class="row"><h1 id="alignLabel" tabindex="-1">Locate the four large holes</h1><button id="cancel">Cancel</button></div>
+<p>Start beside the clipped corner. Select A, B, C and D clockwise. Keep the entire gauge in the photo with the contact face up. Use an unmirrored image.</p>
+<div class="pair">
+<div id="photoBox"><canvas id="photo" width="1000" height="760" tabindex="0" aria-describedby="aimInstructions" role="img" aria-label="Select the four registration holes clockwise"></canvas></div>
+<aside>
+<div id="phase" role="status"></div>
+<div class="zoom"><canvas id="loupe" width="300" height="300" aria-label="Magnified area around the cursor" role="img"></canvas></div>
+<p class="sub" id="aimInstructions">Tap a hole to mark it. For fine control, move the crosshair with the arrow keys and press Enter. Hold Shift to move faster.</p>
+<div class="group"><button id="undo">Undo</button><button id="again">Start over</button><button id="measure" class="primary">Read marks</button></div>
+<p id="photoError" tabindex="-1" role="alert"></p>
+</aside>
+</div>
+</section>
+<div id="bench">
+<div class="row lead"><div><div class="tag" id="type"></div><h1>Contact map</h1></div>
+<div class="group"><button id="realign">Set corners</button><button id="forget" hidden>Clear photo</button><button id="save">Save CSV</button><button id="paper">Print</button></div></div>
+<div class="fault" id="fault" role="alert" hidden></div>
+<p id="surveyNote" role="status" hidden></p>
+<div class="pair">
+<section aria-label="Carrier drawing">
+<div class="drawing" id="diagram"></div>
+<div class="row paper-tools">
+<div class="group" role="group" aria-label="Carrier view"><button id="mapView" aria-pressed="true">Map</button><button id="sheetView" aria-pressed="false">Paper</button></div>
+<label id="guideLabel" hidden><input id="guides" type="checkbox" checked>Outlines</label>
+</div>
+<p id="paperHint" hidden class="sub" aria-live="polite"></p>
+<div class="row key" id="mapKey">
+<div class="group"><span><i class="ring"></i>Target pad</span><span><i class="dot"></i>Probe tip</span><span><i class="dash"></i>Check mark</span></div>
+<span>Contact side · mm</span>
+</div>
+<div id="register" class="row"></div>
+</section>
+<aside id="detail" aria-labelledby="pinID">
+<div class="row"><h2 id="pinID" tabindex="-1"></h2><span id="pinStatus"></span></div>
+<div class="group modes" role="group" aria-label="Detail view"><button id="fitView">Tip fit</button><button id="inkView">Impression</button></div>
+<div id="closeup"></div>
+<canvas id="detailPhoto" width="560" height="356" hidden role="img" aria-label="Local impression"></canvas>
+<div class="row readout"><span>Edge margin</span><strong id="edge"></strong></div>
+<p id="reason" class="sub"></p>
+<dl id="values"></dl>
+<div class="row nav"><button id="back">Previous</button><span id="progress" class="mono"></span><button id="forward">Next</button></div>
+<div id="targetsJump" hidden><button id="returnList">Back to targets</button></div>
+</aside>
+</div>
+<div id="announce" class="sr" aria-live="polite" aria-atomic="true"></div>
+<details id="calibration"><summary>Registration, drift and error budget</summary>
+<div class="two"><div id="calStats"></div><div><p id="equation"></p>
+<p>The reader compares a round tip with a round pad. A positive margin puts the nominal tip inside the pad. The border band covers the allowance, the largest hole offset, the largest paper offset and 1.2 pixels at the lowest measured density.</p>
+<p>Drift is the median X and Y shift across at least four readable marks. It stays in the measurements.</p></div></div>
+</details>
+<section class="observations" aria-labelledby="summaryLabel">
+<div class="row"><h2 id="summaryLabel">Targets</h2><div id="filters" class="group" role="group" aria-label="Filter by result"></div></div>
+<div id="sheet" role="region" tabindex="0" aria-labelledby="summaryLabel">
+<table><thead><tr><th scope="col">Pin</th><th scope="col">Result</th><th scope="col">Margin</th><th scope="col">Offset</th><th scope="col">X</th><th scope="col">Y</th><th scope="col">Pad Ø</th><th scope="col">ΔX</th><th scope="col">ΔY</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+</section>
+</div>
+<details class="manual"><summary>Take an impression and read it</summary>
+<div class="two">
+<div>
+<h2>At the bench</h2>
+<ol>
+<li>Isolate the fixture from power. Check the pin pitch, travel and the actual stack height before pressing. Leave the stencil and desk nest off the fixture.</li>
+<li>Tape a 60 × 36 mm white slip to the contact face of the carrier. Shade J and K through the stencil. Remove the stencil. Lay the transfer film coated side down over the slip.</li>
+<li>Close the fixture once. Remove the film but keep the slip taped down. Seat the carrier on the dark nest with the clipped corner at the upper left.</li>
+<li>Take a straight-on photo in diffuse light. Include all eight holes. Open a JPEG, PNG or WebP file, up to 24 megapixels and 64 MB. The reader processes the file in this tab.</li>
+</ol>
+</div>
+<div>
+<h2>Reading the marks</h2>
+<p>Enter the expected pad centres under Setup. Space targets at least 5.5 mm apart, inside X 18–64 and Y 15–39. Each pad needs one dark, isolated mark near its centre.</p>
+<p>Choose Paper to inspect the slip. Diamonds flag dark spots between targets. A speck of dirt can look like a contact. Turn off Outlines and check the photo. Look along the outer 2 mm of the slip, beyond the scan.</p>
+<p>Select a pad and choose Impression for a closer look. Inspect blank and double marks by hand. The spot check leaves the pin readings unchanged.</p>
+<p>This gauge is a design study. The examples use synthetic images. Check a finished gauge against a known reference. An impression shows where the tip touched. Test continuity separately.</p>
+</div>
+</div>
+</details>
+<footer>
+<div class="row">
+<div class="group">
+<a href="index.html" class="pair-link" target="_blank" rel="noopener noreferrer">See the assembly</a>
+<a href="camera-card.pdf" class="pair-link" target="_blank" rel="noopener noreferrer">Camera card (PDF)</a>
+<a href="sample.csv" class="pair-link" download>Sample targets (CSV)</a>
+</div>
+<span>Documents open in a new tab.</span>
+</div>
+<p>OpenAI Codex helped with the design, code, tests, drawings and text.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const Spec=__SPEC__;
+__READER__
+__SAMPLES__
+__FIELD__
+__APP__
+</script>
+</body>
+</html>

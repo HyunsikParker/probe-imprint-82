@@ -1,0 +1,5 @@
+# Optional CAD checks and redrawing the PDFs (Python 3.13)
+cadquery-ocp-novtk==8.0.1.1.0
+ezdxf==1.4.5
+numpy==2.5.5
+reportlab==5.2.0

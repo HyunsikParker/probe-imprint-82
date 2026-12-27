@@ -1,0 +1,13 @@
+input,id,result,x_mm,y_mm,pad_diameter_mm,tip_diameter_mm,allowance_mm,dx_mm,dy_mm,offset_mm,edge_margin_mm,budget_mm,paper_review,spot_xy_mm
+synthetic_slip,P01,blocked,21,36,2.4,0.4,0.2,,,,,,blocked,
+synthetic_slip,P02,blocked,29,36,2,0.4,0.2,,,,,,blocked,
+synthetic_slip,P03,blocked,37,36,2,0.4,0.2,,,,,,blocked,
+synthetic_slip,P04,blocked,54,36,2.8,0.4,0.2,,,,,,blocked,
+synthetic_slip,P05,blocked,61,32,2.2,0.4,0.2,,,,,,blocked,
+synthetic_slip,P06,blocked,23,25,1.8,0.4,0.2,,,,,,blocked,
+synthetic_slip,P07,blocked,33,27,2.4,0.4,0.2,,,,,,blocked,
+synthetic_slip,P08,blocked,45,27,1.8,0.4,0.2,,,,,,blocked,
+synthetic_slip,P09,blocked,54,24,2,0.4,0.2,,,,,,blocked,
+synthetic_slip,P10,blocked,27,18,2.4,0.4,0.2,,,,,,blocked,
+synthetic_slip,P11,blocked,39,18,2,0.4,0.2,,,,,,blocked,
+synthetic_slip,P12,blocked,59,18,2,0.4,0.2,,,,,,blocked,

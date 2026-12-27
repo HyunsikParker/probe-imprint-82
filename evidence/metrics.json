@@ -1,0 +1,78 @@
+{
+  "field": {
+    "blocked": 32,
+    "cases": 192,
+    "clear": 64,
+    "flagged": 64,
+    "manual": 32,
+    "matched": 192,
+    "p95": 0.03308124581684767,
+    "spots": 96,
+    "unchanged": 192,
+    "worst": 0.03514367732373082
+  },
+  "layers": {
+    "interference": 0.0,
+    "min_gap": 0.21022942236151998,
+    "min_margin": 3.0778412404392976,
+    "negative": -3.2,
+    "nominal": 1.6,
+    "pairs": 17,
+    "paths": 2,
+    "poses": 104,
+    "stages": 3
+  },
+  "lens": {
+    "blocked": 400,
+    "cases": 720,
+    "confirmed": 240,
+    "falseInside": 0,
+    "inside": 3190,
+    "invalid": 400,
+    "issues": 160,
+    "marks": 3680,
+    "maxErr": 0.03992989229831458,
+    "missed": 0,
+    "noRead": 160,
+    "p95": 0.026140342504699005,
+    "raw95": 0.056506587359460375,
+    "valid": 320
+  },
+  "paper": {
+    "accepted_in_error": 0,
+    "contact_status": 264,
+    "max_mm": 0.010349237086379148,
+    "p95_mm": 0.008257800779346142,
+    "pairs": 11,
+    "positions": 110,
+    "slips": 11,
+    "structural_checks": 22
+  },
+  "seat": {
+    "binding": 0.3408428887337732,
+    "broken_edges": 0,
+    "interference": 0.0,
+    "lip_collision": 2.501249999999958,
+    "max_step_error": 1.7280399333685637e-11,
+    "max_stl_error": 2.815219413114556e-06,
+    "paths": 17,
+    "solids": 3,
+    "targets": 12
+  },
+  "spots": {
+    "blocked": 90,
+    "cases": 162,
+    "confirmed": 54,
+    "falseInside": 0,
+    "inside": 720,
+    "invalid": 90,
+    "issues": 36,
+    "marks": 828,
+    "maxErr": 0.018841539337023396,
+    "missed": 0,
+    "noRead": 36,
+    "p95": 0.011449550857867509,
+    "raw95": 0.04987048890513996,
+    "valid": 72
+  }
+}
